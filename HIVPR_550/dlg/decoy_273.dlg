@@ -1,0 +1,1090 @@
+          AutoDock 4.2 Release 4.2.6   
+         (C) 1989-2012 The Scripps Research Institute
+        AutoDock comes with ABSOLUTELY NO WARRANTY.
+        AutoDock is free software, and you are welcome
+        to redistribute it under certain conditions;
+        for details type 'autodock4 -C'
+
+                     main.cc  $Revision: 1.213 $
+
+                   Compiled on Feb 20 2022 at 09:48:33
+
+
+This file was created at:			2:41 23" p.m., 05/03/2026
+                   on host:		"DESKTOP-1RTACLB"
+Current Working Directory = "/home/bosco/TCC_OFICIAL/tcc_bosco/dados/dud_e/HIVPR_550"
+
+      ________________________________________________________________
+
+                   SETTING UP DEFAULT PARAMETER LIBRARY
+      ________________________________________________________________
+
+
+Random number generator was seeded with values 28324, 1777830083.
+Docking parameter file (DPF) used for this docking:		dpf/decoy_273.dpf
+DPF> autodock_parameter_version 4.2       # used by autodock to validate parameter set
+
+	Autodock parameter version 4.2.
+DPF> outlev 1                             # diagnostic output level
+
+Output Level = 1  ADT-COMPATIBLE OUTPUT DURING DOCKING.
+DPF> intelec                              # calculate internal electrostatics
+
+Electrostatic energies will be calculated for all non-bonds between moving atoms.
+DPF> seed pid time                        # seeds for random generator
+
+Random number generator was seeded with values 28324, 1777830083.
+DPF> ligand_types A C Cl                  # atoms types in ligand
+
+DPF> fld receptor_limpo.maps.fld          # grid_data_file
+
+Opening Grid Map Dimensions file:		receptor_limpo.maps.fld
+Grid Point Spacing =				0.375 Angstroms
+
+Even Number of User-specified Grid Points =	54 x-points
+						54 y-points
+						54 z-points
+
+Coordinates of Central Grid Point of Maps =	(20.816, 0.995, 12.621)
+Macromolecule file used to create Grid Maps =	receptor_limpo.pdbqt
+Grid Parameter file used to create Grid Maps =	grid.gpf
+Minimum coordinates in grid = (10.691, -9.130, 2.496)
+Maximum coordinates in grid = (30.941, 11.120, 22.746)
+
+DPF> map receptor_limpo.A.map             # atom-specific affinity map
+
+DPF> map receptor_limpo.C.map             # atom-specific affinity map
+
+DPF> map receptor_limpo.Cl.map            # atom-specific affinity map
+
+DPF> elecmap receptor_limpo.e.map         # electrostatics map
+
+DPF> desolvmap receptor_limpo.d.map       # desolvation map
+
+DPF> move decoy_273.pdbqt                 # small molecule
+
+1,4-interactions will be _ignored_ in the non-bonded internal energy calculation.
+
+Ligand PDBQT file = "decoy_273.pdbqt"
+
+INPUT LIGAND PDBQT FILE:
+________________________
+
+INPUT-LIGAND-PDBQT: REMARK  1 active torsions:
+INPUT-LIGAND-PDBQT: REMARK  status: ('A' for Active; 'I' for Inactive)
+INPUT-LIGAND-PDBQT: REMARK    1  A    between atoms: C_4  and  C_5 
+INPUT-LIGAND-PDBQT: ROOT
+INPUT-LIGAND-PDBQT: HETATM    1  C   UNL     1      -0.019   1.526   0.010  1.00  0.00     0.010 C 
+INPUT-LIGAND-PDBQT: HETATM    2  C   UNL     1       0.002  -0.004   0.002  1.00  0.00    -0.013 A 
+INPUT-LIGAND-PDBQT: HETATM    3  C   UNL     1      -0.828  -0.728   1.065  1.00  0.00     0.010 A 
+INPUT-LIGAND-PDBQT: HETATM    4  C   UNL     1       0.700  -0.708   1.168  1.00  0.00     0.003 A 
+INPUT-LIGAND-PDBQT: ENDROOT
+INPUT-LIGAND-PDBQT: BRANCH   4   5
+INPUT-LIGAND-PDBQT: HETATM    5  C   UNL     1       1.323   0.173   2.253  1.00  0.00     0.119 C 
+INPUT-LIGAND-PDBQT: HETATM    6 CL   UNL     1       2.207  -0.864   3.434  1.00  0.00    -0.130 Cl
+INPUT-LIGAND-PDBQT: ENDBRANCH   4   5
+INPUT-LIGAND-PDBQT: TORSDOF 1
+________________________________________________________________________________
+
+Total charge on ligand                               =	-0.001 e
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_4  and  C_5 
+
+
+Number of Rotatable Bonds in Small Molecule =	1 torsions
+Number of atoms in ligand:  6
+
+Number of non-hydrogen atoms in ligand:  6
+
+Number of vibrational degrees of freedom of ligand:  12
+
+
+Number of torsional degrees of freedom = 1
+Estimated loss of torsional free energy upon binding = +0.2983 kcal/mol
+
+
+DPF> about 0.564 -0.101 1.322            # small molecule center
+
+Small molecule center of rotation =	(+0.564, -0.101, +1.322)
+
+DPF> tran0 random                         # initial coordinates/A or random
+
+Initial translation =			(30.421, 6.017, 12.678) Angstroms
+DPF> quaternion0 random                   # initial orientation
+
+Each run will begin with a new, random initial orientation.
+Initial quaternion,  (x,y,z,w) =	( -0.882, 0.342, -0.248, 0.209 ),
+DPF> dihe0 random                         # initial dihedrals (relative) or random
+
+DPF> torsdof 1                            # torsional degrees of freedom
+
+Number of torsional degrees of freedom = 1
+Free energy coefficient for torsional degrees of freedom = 0.2983, the factory default value.
+
+Estimated loss of torsional free energy upon binding = +0.2983 kcal/mol
+
+DPF> rmstol 2.0                           # cluster_tolerance/A
+
+Maximum RMS tolerance for conformational cluster analysis = 2.00 Angstroms
+DPF> extnrg 1000.0                        # external grid energy
+
+External grid energy (beyond grid map walls) = 1000.00
+
+DPF> e0max 0.0 10000                      # max initial energy; max number of retries
+
+Using user-specified maximum number of retries for simanneal initialization, 10000 retries.
+If the simanneal initial energy is greater than e0max, 0.000,
+then a new, random initial state will be created.
+
+DPF> ga_pop_size 150                      # number of individuals in population
+
+A population of 150 individuals will be used
+DPF> ga_num_evals 2500000                 # maximum number of energy evaluations
+
+There will be at most 2500000 function evaluations used.
+DPF> ga_num_generations 27000             # maximum number of generations
+
+The GA will run for at most 27000 generations.
+DPF> ga_elitism 1                         # number of top individuals to survive to next generation
+
+The 1 best will be preserved each GA generation.
+DPF> ga_mutation_rate 0.02                # rate of gene mutation
+
+The mutation rate is 0.020000.
+DPF> ga_crossover_rate 0.8                # rate of crossover
+
+The crossover rate is 0.800000.
+DPF> ga_window_size 10                    # 
+
+The GA's selection window is 10 generations.
+DPF> ga_cauchy_alpha 0.0                  # Alpha parameter of Cauchy distribution
+
+The alpha parameter (for the Cauchy distribution) is being set to 0.000000.
+DPF> ga_cauchy_beta 1.0                   # Beta parameter Cauchy distribution
+
+The beta parameter (for the Cauchy distribution) is being set to 1.000000.
+DPF> set_ga                               # set the above parameters for GA or LGA
+
+DPF> sw_max_its 300                       # iterations of Solis & Wets local search
+
+Solis & Wets algorithms will perform at most 300 iterations.
+DPF> sw_max_succ 4                        # consecutive successes before changing rho
+
+Solis & Wets algorithms expand rho every 4 in a row successes.
+DPF> sw_max_fail 4                        # consecutive failures before changing rho
+
+Solis & Wets algorithms contract rho every 4 in a row failures.
+DPF> sw_rho 1.0                           # size of local search space to sample
+
+rho is set to 1.000000.
+DPF> sw_lb_rho 0.01                       # lower bound on rho
+
+rho will never get smaller than 0.010000.
+DPF> ls_search_freq 0.06                  # probability of performing local search on individual
+
+Local search will be performed with frequency 0.060000.
+DPF> set_psw1                             # set the above pseudo-Solis & Wets parameters
+
+Creating a new Local Search object using the pseudo-Solis-Wets algorithm (pSW1) with the current settings.
+
+DPF> unbound_model extended               # state of unbound ligand
+
+autodock4: WARNING: Using autodock4.0 unbound extended model in autodock4.2!
+Computing the energy of the unbound state of the ligand,
+given the torsion tree defined in the ligand file.
+
+
+	BEGINNING COMPUTATION OF UNBOUND EXTENDED STATE USING LGA
+	_________________________________________________________
+
+
+Date:	Sun May  3 14:41:24 2026
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 1000000 energy evaluations.
+
+Final-Value: -13.524
+
+Finished Lamarckian Genetic Algorithm (LGA)
+2:41 25" p.m., 05/03/2026
+
+Total number of Energy Evaluations: 1000122
+Total number of Generations:        1505
+
+
+		Ligand Intramolecular Energy Analysis
+		=====================================
+
+Non-bond  Atom1-Atom2  Distance   Total        Elec     vdW        Hb     Desolv     Sol_fn   Type Dielectric
+________  ___________  ________   ______  _________  ________ ________  ________   ________   ____ __________
+      1       1-6       4.6939   -0.0302    -0.0006   -0.0276   +0.0000   -0.0021    +0.0565   1    22.823
+      2       2-6       4.1466   -0.0330    +0.0010   -0.0338   +0.0000   -0.0002    +0.0681   1    19.447
+      3       3-6       3.9576   -0.0349    -0.0008   -0.0338   +0.0000   -0.0003    +0.0723   1    18.327
+                                ________   ________  ________  ________  ________
+Total                            -0.0982    -0.0004   -0.0952    +0.0000   -0.0025
+                                ________  ________  ________  ________ ________
+                                   Total       Elec       vdW        Hb    Desolv
+
+
+	Per-atom Intramolecular Energy Analysis
+	=======================================
+
+Atom Type   Total     Elec       vdW        Hb     Desolv 
+____ ___  ________  ________  ________  ________  ________
+   1  C    -0.0151   -0.0003   -0.0138   +0.0000   -0.0010
+   2  A    -0.0165   +0.0005   -0.0169   +0.0000   -0.0001
+   3  A    -0.0175   -0.0004   -0.0169   +0.0000   -0.0001
+   4  A    +0.0000   +0.0000   +0.0000   +0.0000   +0.0000
+   5  C    +0.0000   +0.0000   +0.0000   +0.0000   +0.0000
+   6  Cl   -0.0491   -0.0002   -0.0476   +0.0000   -0.0013
+
+
+Total Intramolecular Interaction Energy   = -0.098 kcal/mol
+
+
+The internal energy of the unbound extended state was computed to be -0.098 kcal/mol
+
+NOTE:   The AutoDock internal energy of the "extended" state was negative.
+
+NOTE:   The unbound state was set to the "extended" state.
+
+
+
+The internal energy of the unbound state was set to -0.098 kcal/mol
+
+
+
+	FINAL UNBOUND STATE
+	___________________
+
+
+Detailed state:  trans 15.408 -5.294 10.036 quatxyzw -0.043967 0.443098 0.769825 0.457275 center 0.564 -0.101 1.322 ntor 1 12.0839
+State:	 15.408  -5.294  10.036  -0.049  0.498  0.866 125.577     12.08
+
+UNBOUND: MODEL        0
+UNBOUND: USER    Run = 0
+UNBOUND: USER    DPF = dpf/decoy_273.dpf
+UNBOUND: USER  
+UNBOUND: USER    (1) Final Intermolecular Energy     =   +0.00 kcal/mol
+UNBOUND: USER        vdW + Hbond + desolv Energy     =   +0.00 kcal/mol
+UNBOUND: USER        Electrostatic Energy            =   +0.00 kcal/mol
+UNBOUND: USER    (2) Final Total Internal Energy     =   -0.10 kcal/mol
+UNBOUND: USER    (3) Torsional Free Energy           =   +0.30 kcal/mol
+UNBOUND: USER    (4) Unbound System's Energy         =   -0.10 kcal/mol
+UNBOUND: USER    
+UNBOUND: USER    
+UNBOUND: USER    NEWDPF move decoy_273.pdbqt
+UNBOUND: USER    NEWDPF about 0.564000 -0.101000 1.322000
+UNBOUND: USER    NEWDPF tran0 15.407568 -5.294248 10.035979
+UNBOUND: USER    NEWDPF quaternion0 -0.043967 0.443098 0.769825 0.457275
+UNBOUND: USER    NEWDPF axisangle0 -0.049439 0.498241 0.865628 125.577235
+UNBOUND: USER    NEWDPF quat0 -0.049439 0.498241 0.865628 125.577235
+UNBOUND: USER    NEWDPF dihe0 12.08 
+UNBOUND: USER  keepresnum = 1 
+UNBOUND: USER  
+UNBOUND: REMARK  1 active torsions:
+UNBOUND: REMARK  status: ('A' for Active; 'I' for Inactive)
+UNBOUND: REMARK    1  A    between atoms: C_4  and  C_5 
+UNBOUND: USER                              x       y       z     vdW  Elec       q    Type
+UNBOUND: USER                           _______ _______ _______ _____ _____    ______ ____
+UNBOUND: ROOT
+UNBOUND: ATOM      1  C   UNL     1      17.447  -6.011  10.223 +0.00 +0.00    +0.010 C 
+UNBOUND: ATOM      2  C   UNL     1      16.421  -5.742   9.120 +0.00 +0.00    -0.013 A 
+UNBOUND: ATOM      3  C   UNL     1      15.917  -4.306   8.958 +0.00 +0.00    +0.010 A 
+UNBOUND: ATOM      4  C   UNL     1      14.998  -5.379   9.550 +0.00 +0.00    +0.003 A 
+UNBOUND: ENDROOT
+UNBOUND: BRANCH   4   5
+UNBOUND: ATOM      5  C   UNL     1      14.711  -5.312  11.052 +0.00 +0.00    +0.119 C 
+UNBOUND: ATOM      6 CL   UNL     1      12.930  -5.372  11.326 +0.00 +0.00    -0.130 Cl
+UNBOUND: ENDBRANCH   4   5
+UNBOUND: TORSDOF 1
+UNBOUND: TER
+UNBOUND: ENDMDL
+________________________________________________________________________________
+
+DPF> ga_run 10                            # do this many hybrid GA-LS runs
+
+centering ligand on specified point: 0.564 -0.101 1.322
+Furthest true ligand atom from "about" center is 2.782 Angstroms (maxrad).
+Number of requested GA dockings = 10 runs
+Unbound model to be used is 'extended' [AutoDock 4.0 default].
+
+	BEGINNING GENETIC ALGORITHM DOCKING 1 of 10
+Run: 1 Seed: 1450726322 82354447 [ Run 1 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -3.185
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 15.343 -5.607 19.097 quatxyzw 0.423259 0.446132 -0.613072 0.495944 center 0.564 -0.101 1.322 ntor 1 63.7969
+State:	 15.343  -5.607  19.097   0.487  0.514 -0.706 120.536     63.80
+
+DOCKED: MODEL        1
+DOCKED: USER    Run = 1
+DOCKED: USER    DPF = dpf/decoy_273.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -2.79 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    9.04 mM (millimolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -3.08 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -3.08 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   +0.00 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -0.10 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.30 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -0.10 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_273.pdbqt
+DOCKED: USER    NEWDPF about 0.564000 -0.101000 1.322000
+DOCKED: USER    NEWDPF tran0 15.343479 -5.607429 19.097417
+DOCKED: USER    NEWDPF quaternion0 0.423259 0.446132 -0.613072 0.495944
+DOCKED: USER    NEWDPF axisangle0 0.487427 0.513767 -0.706016 120.536025
+DOCKED: USER    NEWDPF quat0 0.487427 0.513767 -0.706016 120.536025
+DOCKED: USER    NEWDPF dihe0 63.80 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  1 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_4  and  C_5 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  C   UNL     1      16.317  -6.194  17.249 -0.49 -0.00    +0.010 C 
+DOCKED: ATOM      2  C   UNL     1      16.674  -6.004  18.725 -0.49 +0.00    -0.013 A 
+DOCKED: ATOM      3  C   UNL     1      15.944  -6.878  19.747 -0.63 -0.00    +0.010 A 
+DOCKED: ATOM      4  C   UNL     1      15.611  -5.387  19.636 -0.47 -0.00    +0.003 A 
+DOCKED: ENDROOT
+DOCKED: BRANCH   4   5
+DOCKED: ATOM      5  C   UNL     1      14.272  -5.008  19.001 -0.41 -0.00    +0.119 C 
+DOCKED: ATOM      6 CL   UNL     1      14.107  -3.212  18.975 -0.60 +0.00    -0.130 Cl
+DOCKED: ENDBRANCH   4   5
+DOCKED: TORSDOF 1
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 2 of 10
+Run: 2 Seed: 2092364775 1606333597 [ Run 2 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -3.185
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 15.332 -5.595 19.131 quatxyzw -0.414891 -0.457805 0.607832 -0.498819 center 0.564 -0.101 1.322 ntor 1 66.8914
+State:	 15.332  -5.595  19.131  -0.479 -0.528  0.701 -120.156     66.89
+
+DOCKED: MODEL        2
+DOCKED: USER    Run = 2
+DOCKED: USER    DPF = dpf/decoy_273.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -2.79 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    9.04 mM (millimolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -3.08 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -3.08 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   +0.00 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -0.10 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.30 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -0.10 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_273.pdbqt
+DOCKED: USER    NEWDPF about 0.564000 -0.101000 1.322000
+DOCKED: USER    NEWDPF tran0 15.332177 -5.595262 19.131453
+DOCKED: USER    NEWDPF quaternion0 -0.414891 -0.457805 0.607832 -0.498819
+DOCKED: USER    NEWDPF axisangle0 -0.478699 -0.528212 0.701312 -120.156208
+DOCKED: USER    NEWDPF quat0 -0.478699 -0.528212 0.701312 -120.156208
+DOCKED: USER    NEWDPF dihe0 66.89 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  1 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_4  and  C_5 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  C   UNL     1      16.317  -6.118  17.270 -0.49 -0.00    +0.010 C 
+DOCKED: ATOM      2  C   UNL     1      16.668  -5.969  18.752 -0.49 +0.00    -0.013 A 
+DOCKED: ATOM      3  C   UNL     1      15.941  -6.879  19.745 -0.63 -0.00    +0.010 A 
+DOCKED: ATOM      4  C   UNL     1      15.596  -5.389  19.678 -0.47 -0.00    +0.003 A 
+DOCKED: ENDROOT
+DOCKED: BRANCH   4   5
+DOCKED: ATOM      5  C   UNL     1      14.255  -5.002  19.050 -0.41 -0.00    +0.119 C 
+DOCKED: ATOM      6 CL   UNL     1      14.115  -3.205  18.993 -0.60 +0.00    -0.130 Cl
+DOCKED: ENDBRANCH   4   5
+DOCKED: TORSDOF 1
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 3 of 10
+Run: 3 Seed: 1079819040 1737187988 [ Run 3 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -3.145
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 14.984 -4.680 19.862 quatxyzw -0.807085 0.070896 0.118732 0.574013 center 0.564 -0.101 1.322 ntor 1 28.1531
+State:	 14.984  -4.680  19.862  -0.986  0.087  0.145 109.939     28.15
+
+DOCKED: MODEL        3
+DOCKED: USER    Run = 3
+DOCKED: USER    DPF = dpf/decoy_273.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -2.75 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    9.66 mM (millimolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -3.04 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -3.05 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   +0.01 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -0.10 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.30 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -0.10 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_273.pdbqt
+DOCKED: USER    NEWDPF about 0.564000 -0.101000 1.322000
+DOCKED: USER    NEWDPF tran0 14.984137 -4.679812 19.862328
+DOCKED: USER    NEWDPF quaternion0 -0.807085 0.070896 0.118732 0.574013
+DOCKED: USER    NEWDPF axisangle0 -0.985636 0.086580 0.144999 109.938973
+DOCKED: USER    NEWDPF quat0 -0.985636 0.086580 0.144999 109.938973
+DOCKED: USER    NEWDPF dihe0 28.15 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  1 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_4  and  C_5 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  C   UNL     1      14.817  -3.879  21.872 -0.54 -0.00    +0.010 C 
+DOCKED: ATOM      2  C   UNL     1      14.806  -3.370  20.429 -0.44 +0.00    -0.013 A 
+DOCKED: ATOM      3  C   UNL     1      13.702  -3.889  19.505 -0.49 +0.00    +0.010 A 
+DOCKED: ATOM      4  C   UNL     1      15.144  -4.373  19.323 -0.42 -0.00    +0.003 A 
+DOCKED: ENDROOT
+DOCKED: BRANCH   4   5
+DOCKED: ATOM      5  C   UNL     1      15.466  -5.808  19.746 -0.48 -0.00    +0.119 C 
+DOCKED: ATOM      6 CL   UNL     1      16.690  -6.505  18.620 -0.68 +0.01    -0.130 Cl
+DOCKED: ENDBRANCH   4   5
+DOCKED: TORSDOF 1
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 4 of 10
+Run: 4 Seed: 226353594 1849625211 [ Run 4 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -3.143
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 14.822 -4.733 19.699 quatxyzw 0.735136 0.021454 -0.112297 -0.668209 center 0.564 -0.101 1.322 ntor 1 28.4353
+State:	 14.822  -4.733  19.699   0.988  0.029 -0.151 -96.142     28.44
+
+DOCKED: MODEL        4
+DOCKED: USER    Run = 4
+DOCKED: USER    DPF = dpf/decoy_273.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -2.75 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    9.71 mM (millimolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -3.04 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -3.05 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   +0.01 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -0.10 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.30 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -0.10 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_273.pdbqt
+DOCKED: USER    NEWDPF about 0.564000 -0.101000 1.322000
+DOCKED: USER    NEWDPF tran0 14.821872 -4.733216 19.698932
+DOCKED: USER    NEWDPF quaternion0 0.735136 0.021454 -0.112297 -0.668209
+DOCKED: USER    NEWDPF axisangle0 0.988122 0.028838 -0.150942 -96.141999
+DOCKED: USER    NEWDPF quat0 0.988122 0.028838 -0.150942 -96.141999
+DOCKED: USER    NEWDPF dihe0 28.44 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  1 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_4  and  C_5 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  C   UNL     1      14.729  -3.541  21.510 -0.54 -0.00    +0.010 C 
+DOCKED: ATOM      2  C   UNL     1      14.472  -3.374  20.011 -0.45 +0.00    -0.013 A 
+DOCKED: ATOM      3  C   UNL     1      13.387  -4.248  19.377 -0.46 +0.00    +0.010 A 
+DOCKED: ATOM      4  C   UNL     1      14.865  -4.533  19.092 -0.44 -0.00    +0.003 A 
+DOCKED: ENDROOT
+DOCKED: BRANCH   4   5
+DOCKED: ATOM      5  C   UNL     1      15.484  -5.771  19.744 -0.48 -0.00    +0.119 C 
+DOCKED: ATOM      6 CL   UNL     1      16.692  -6.500  18.621 -0.68 +0.01    -0.130 Cl
+DOCKED: ENDBRANCH   4   5
+DOCKED: TORSDOF 1
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 5 of 10
+Run: 5 Seed: 33861221 467404545 [ Run 5 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -3.146
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 14.996 -4.667 19.839 quatxyzw -0.800632 0.060375 0.111504 0.585586 center 0.564 -0.101 1.322 ntor 1 25.4522
+State:	 14.996  -4.667  19.839  -0.988  0.074  0.138 108.311     25.45
+
+DOCKED: MODEL        5
+DOCKED: USER    Run = 5
+DOCKED: USER    DPF = dpf/decoy_273.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -2.75 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    9.64 mM (millimolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -3.05 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -3.06 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   +0.01 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -0.10 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.30 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -0.10 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_273.pdbqt
+DOCKED: USER    NEWDPF about 0.564000 -0.101000 1.322000
+DOCKED: USER    NEWDPF tran0 14.995964 -4.667117 19.838533
+DOCKED: USER    NEWDPF quaternion0 -0.800632 0.060375 0.111504 0.585586
+DOCKED: USER    NEWDPF axisangle0 -0.987690 0.074481 0.137556 108.311250
+DOCKED: USER    NEWDPF quat0 -0.987690 0.074481 0.137556 108.311250
+DOCKED: USER    NEWDPF dihe0 25.45 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  1 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_4  and  C_5 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  C   UNL     1      14.814  -3.821  21.828 -0.54 -0.00    +0.010 C 
+DOCKED: ATOM      2  C   UNL     1      14.784  -3.349  20.373 -0.44 +0.00    -0.013 A 
+DOCKED: ATOM      3  C   UNL     1      13.692  -3.921  19.467 -0.49 +0.00    +0.010 A 
+DOCKED: ATOM      4  C   UNL     1      15.145  -4.369  19.291 -0.42 -0.00    +0.003 A 
+DOCKED: ENDROOT
+DOCKED: BRANCH   4   5
+DOCKED: ATOM      5  C   UNL     1      15.508  -5.784  19.748 -0.49 -0.00    +0.119 C 
+DOCKED: ATOM      6 CL   UNL     1      16.687  -6.505  18.590 -0.68 +0.01    -0.130 Cl
+DOCKED: ENDBRANCH   4   5
+DOCKED: TORSDOF 1
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 6 of 10
+Run: 6 Seed: 1324306535 430141252 [ Run 6 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -3.164
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 15.352 -5.584 19.135 quatxyzw -0.424695 -0.483717 0.592526 -0.484319 center 0.564 -0.101 1.322 ntor 1 66.5518
+State:	 15.352  -5.584  19.135  -0.485 -0.553  0.677 -122.064     66.55
+
+DOCKED: MODEL        6
+DOCKED: USER    Run = 6
+DOCKED: USER    DPF = dpf/decoy_273.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -2.77 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    9.35 mM (millimolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -3.06 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -3.06 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   +0.00 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -0.10 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.30 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -0.10 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_273.pdbqt
+DOCKED: USER    NEWDPF about 0.564000 -0.101000 1.322000
+DOCKED: USER    NEWDPF tran0 15.352334 -5.583501 19.135418
+DOCKED: USER    NEWDPF quaternion0 -0.424695 -0.483717 0.592526 -0.484319
+DOCKED: USER    NEWDPF axisangle0 -0.485426 -0.552888 0.677256 -122.064326
+DOCKED: USER    NEWDPF quat0 -0.485426 -0.552888 0.677256 -122.064326
+DOCKED: USER    NEWDPF dihe0 66.55 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  1 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_4  and  C_5 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  C   UNL     1      16.461  -6.048  17.329 -0.49 -0.00    +0.010 C 
+DOCKED: ATOM      2  C   UNL     1      16.715  -5.929  18.833 -0.47 +0.00    -0.013 A 
+DOCKED: ATOM      3  C   UNL     1      15.941  -6.873  19.757 -0.63 -0.00    +0.010 A 
+DOCKED: ATOM      4  C   UNL     1      15.578  -5.386  19.702 -0.47 -0.00    +0.003 A 
+DOCKED: ENDROOT
+DOCKED: BRANCH   4   5
+DOCKED: ATOM      5  C   UNL     1      14.274  -5.004  18.999 -0.41 -0.00    +0.119 C 
+DOCKED: ATOM      6 CL   UNL     1      14.104  -3.209  18.984 -0.60 +0.00    -0.130 Cl
+DOCKED: ENDBRANCH   4   5
+DOCKED: TORSDOF 1
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 7 of 10
+Run: 7 Seed: 1634480903 2035375829 [ Run 7 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -3.141
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 14.915 -4.626 19.748 quatxyzw 0.772106 -0.061044 -0.132819 -0.618454 center 0.564 -0.101 1.322 ntor 1 33.4267
+State:	 14.915  -4.626  19.748   0.983 -0.078 -0.169 -103.593     33.43
+
+DOCKED: MODEL        7
+DOCKED: USER    Run = 7
+DOCKED: USER    DPF = dpf/decoy_273.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -2.74 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    9.73 mM (millimolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -3.04 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -3.05 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   +0.01 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -0.10 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.30 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -0.10 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_273.pdbqt
+DOCKED: USER    NEWDPF about 0.564000 -0.101000 1.322000
+DOCKED: USER    NEWDPF tran0 14.914543 -4.625859 19.748479
+DOCKED: USER    NEWDPF quaternion0 0.772106 -0.061044 -0.132819 -0.618454
+DOCKED: USER    NEWDPF axisangle0 0.982547 -0.077682 -0.169019 -103.593367
+DOCKED: USER    NEWDPF quat0 0.982547 -0.077682 -0.169019 -103.593367
+DOCKED: USER    NEWDPF dihe0 33.43 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  1 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_4  and  C_5 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  C   UNL     1      14.839  -3.614  21.666 -0.54 -0.00    +0.010 C 
+DOCKED: ATOM      2  C   UNL     1      14.754  -3.263  20.179 -0.44 +0.00    -0.013 A 
+DOCKED: ATOM      3  C   UNL     1      13.610  -3.882  19.371 -0.48 +0.00    +0.010 A 
+DOCKED: ATOM      4  C   UNL     1      15.045  -4.378  19.172 -0.43 -0.00    +0.003 A 
+DOCKED: ENDROOT
+DOCKED: BRANCH   4   5
+DOCKED: ATOM      5  C   UNL     1      15.399  -5.758  19.730 -0.48 -0.00    +0.119 C 
+DOCKED: ATOM      6 CL   UNL     1      16.687  -6.505  18.713 -0.68 +0.01    -0.130 Cl
+DOCKED: ENDBRANCH   4   5
+DOCKED: TORSDOF 1
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 8 of 10
+Run: 8 Seed: 2028339248 1674407955 [ Run 8 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -3.148
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 14.998 -4.638 19.820 quatxyzw 0.794936 -0.062132 -0.113209 -0.592790 center 0.564 -0.101 1.322 ntor 1 25.9499
+State:	 14.998  -4.638  19.820   0.987 -0.077 -0.141 -107.290     25.95
+
+DOCKED: MODEL        8
+DOCKED: USER    Run = 8
+DOCKED: USER    DPF = dpf/decoy_273.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -2.75 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    9.61 mM (millimolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -3.05 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -3.06 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   +0.01 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -0.10 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.30 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -0.10 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_273.pdbqt
+DOCKED: USER    NEWDPF about 0.564000 -0.101000 1.322000
+DOCKED: USER    NEWDPF tran0 14.998427 -4.638463 19.820132
+DOCKED: USER    NEWDPF quaternion0 0.794936 -0.062132 -0.113209 -0.592790
+DOCKED: USER    NEWDPF axisangle0 0.987060 -0.077149 -0.140570 -107.289549
+DOCKED: USER    NEWDPF quat0 0.987060 -0.077149 -0.140570 -107.289549
+DOCKED: USER    NEWDPF dihe0 25.95 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  1 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_4  and  C_5 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  C   UNL     1      14.825  -3.756  21.795 -0.54 -0.00    +0.010 C 
+DOCKED: ATOM      2  C   UNL     1      14.793  -3.310  20.331 -0.44 +0.00    -0.013 A 
+DOCKED: ATOM      3  C   UNL     1      13.696  -3.894  19.438 -0.49 +0.00    +0.010 A 
+DOCKED: ATOM      4  C   UNL     1      15.147  -4.351  19.267 -0.42 -0.00    +0.003 A 
+DOCKED: ENDROOT
+DOCKED: BRANCH   4   5
+DOCKED: ATOM      5  C   UNL     1      15.506  -5.759  19.749 -0.48 -0.00    +0.119 C 
+DOCKED: ATOM      6 CL   UNL     1      16.690  -6.500  18.609 -0.68 +0.01    -0.130 Cl
+DOCKED: ENDBRANCH   4   5
+DOCKED: TORSDOF 1
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 9 of 10
+Run: 9 Seed: 286161739 692955637 [ Run 9 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -3.173
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 15.339 -5.575 19.170 quatxyzw 0.409102 0.469375 -0.598633 0.503945 center 0.564 -0.101 1.322 ntor 1 71.2648
+State:	 15.339  -5.575  19.170   0.474  0.543 -0.693 119.477     71.26
+
+DOCKED: MODEL        9
+DOCKED: USER    Run = 9
+DOCKED: USER    DPF = dpf/decoy_273.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -2.78 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    9.22 mM (millimolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -3.07 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -3.07 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   +0.00 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -0.10 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.30 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -0.10 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_273.pdbqt
+DOCKED: USER    NEWDPF about 0.564000 -0.101000 1.322000
+DOCKED: USER    NEWDPF tran0 15.339456 -5.574994 19.170321
+DOCKED: USER    NEWDPF quaternion0 0.409102 0.469375 -0.598633 0.503945
+DOCKED: USER    NEWDPF axisangle0 0.473643 0.543425 -0.693074 119.477296
+DOCKED: USER    NEWDPF quat0 0.473643 0.543425 -0.693074 119.477296
+DOCKED: USER    NEWDPF dihe0 71.26 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  1 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_4  and  C_5 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  C   UNL     1      16.338  -6.038  17.300 -0.49 -0.00    +0.010 C 
+DOCKED: ATOM      2  C   UNL     1      16.678  -5.937  18.789 -0.48 +0.00    -0.013 A 
+DOCKED: ATOM      3  C   UNL     1      15.943  -6.879  19.747 -0.63 -0.00    +0.010 A 
+DOCKED: ATOM      4  C   UNL     1      15.599  -5.386  19.725 -0.47 -0.00    +0.003 A 
+DOCKED: ENDROOT
+DOCKED: BRANCH   4   5
+DOCKED: ATOM      5  C   UNL     1      14.263  -4.979  19.100 -0.41 -0.00    +0.119 C 
+DOCKED: ATOM      6 CL   UNL     1      14.179  -3.182  18.983 -0.60 +0.01    -0.130 Cl
+DOCKED: ENDBRANCH   4   5
+DOCKED: TORSDOF 1
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 10 of 10
+Run: 10 Seed: 1097757675 111976442 [ Run 10 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -3.151
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 14.995 -4.619 19.780 quatxyzw -0.789682 0.063185 0.106636 0.600865 center 0.564 -0.101 1.322 ntor 1 24.8485
+State:	 14.995  -4.619  19.780  -0.988  0.079  0.133 106.136     24.85
+
+DOCKED: MODEL       10
+DOCKED: USER    Run = 10
+DOCKED: USER    DPF = dpf/decoy_273.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -2.75 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    9.58 mM (millimolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -3.05 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -3.06 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   +0.01 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -0.10 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.30 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -0.10 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_273.pdbqt
+DOCKED: USER    NEWDPF about 0.564000 -0.101000 1.322000
+DOCKED: USER    NEWDPF tran0 14.995021 -4.618810 19.780116
+DOCKED: USER    NEWDPF quaternion0 -0.789682 0.063185 0.106636 0.600865
+DOCKED: USER    NEWDPF axisangle0 -0.987905 0.079045 0.133404 106.136254
+DOCKED: USER    NEWDPF quat0 -0.987905 0.079045 0.133404 106.136254
+DOCKED: USER    NEWDPF dihe0 24.85 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  1 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_4  and  C_5 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  C   UNL     1      14.797  -3.698  21.735 -0.54 -0.00    +0.010 C 
+DOCKED: ATOM      2  C   UNL     1      14.776  -3.282  20.262 -0.44 +0.00    -0.013 A 
+DOCKED: ATOM      3  C   UNL     1      13.691  -3.892  19.371 -0.50 +0.00    +0.010 A 
+DOCKED: ATOM      4  C   UNL     1      15.147  -4.342  19.223 -0.42 -0.00    +0.003 A 
+DOCKED: ENDROOT
+DOCKED: BRANCH   4   5
+DOCKED: ATOM      5  C   UNL     1      15.511  -5.737  19.736 -0.48 -0.00    +0.119 C 
+DOCKED: ATOM      6 CL   UNL     1      16.687  -6.505  18.605 -0.68 +0.01    -0.130 Cl
+DOCKED: ENDBRANCH   4   5
+DOCKED: TORSDOF 1
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+DPF> analysis                             # perform a ranked cluster analysis
+
+
+		CLUSTER ANALYSIS OF CONFORMATIONS
+		_________________________________
+
+Number of conformations = 10
+
+RMSD cluster analysis will be performed using the ligand atoms only (6 / 6 total atoms).
+
+Outputting structurally similar clusters, ranked in order of increasing energy.
+
+
+________________________________________________________________________________
+
+Number of distinct conformational clusters found = 2,  out of 10 runs,
+Using an rmsd-tolerance of 2.0 A
+
+
+	CLUSTERING HISTOGRAM
+	____________________
+
+________________________________________________________________________________
+     |           |     |           |     |                                    
+Clus | Lowest    | Run | Mean      | Num | Histogram                          
+-ter | Binding   |     | Binding   | in  |                                    
+Rank | Energy    |     | Energy    | Clus|    5    10   15   20   25   30   35
+_____|___________|_____|___________|_____|____:____|____:____|____:____|____:___
+   1 |     -2.79 |   1 |     -2.78 |   4 |####
+   2 |     -2.75 |  10 |     -2.75 |   6 |######
+_____|___________|_____|___________|_____|______________________________________
+
+
+Number of multi-member conformational clusters found = 2, out of 10 runs.
+
+	RMSD TABLE
+	__________
+
+_____________________________________________________________________
+     |      |      |           |         |                 |
+Rank | Sub- | Run  | Binding   | Cluster | Reference       | Grep
+     | Rank |      | Energy    | RMSD    | RMSD            | Pattern
+_____|______|______|___________|_________|_________________|___________
+   1      1      1       -2.79      0.00     22.90           RANKING
+   1      2      2       -2.79      0.05     22.91           RANKING
+   1      3      9       -2.78      0.10     22.93           RANKING
+   1      4      6       -2.77      0.11     22.94           RANKING
+   2      1     10       -2.75      0.00     23.16           RANKING
+   2      2      8       -2.75      0.06     23.20           RANKING
+   2      3      5       -2.75      0.10     23.22           RANKING
+   2      4      3       -2.75      0.14     23.24           RANKING
+   2      5      4       -2.75      0.32     22.99           RANKING
+   2      6      7       -2.74      0.11     23.11           RANKING
+_______________________________________________________________________
+
+
+
+	INFORMATION ENTROPY ANALYSIS FOR THIS CLUSTERING
+	________________________________________________
+
+
+Information entropy for this clustering = 0.29  (rmstol = 2.00 Angstrom)
+
+_______________________________________________________________________
+
+
+	STATISTICAL MECHANICAL ANALYSIS
+	_______________________________
+
+
+Partition function, Q =    10.05            at Temperature, T = 298.15 K
+Free energy,        A ~ -1367.00 kcal/mol   at Temperature, T = 298.15 K
+Internal energy,    U =    -2.76 kcal/mol   at Temperature, T = 298.15 K
+Entropy,            S =     4.58 kcal/mol/K at Temperature, T = 298.15 K
+
+_______________________________________________________________________
+
+
+	LOWEST ENERGY DOCKED CONFORMATION from EACH CLUSTER
+	___________________________________________________
+
+
+
+Keeping original residue number (specified in the input PDBQ file) for outputting.
+
+MODEL        1
+USER    Run = 1
+USER    Cluster Rank = 1
+USER    Number of conformations in this cluster = 4
+USER  
+USER    RMSD from reference structure       = 22.900 A
+USER  
+USER    Estimated Free Energy of Binding    =   -2.79 kcal/mol  [=(1)+(2)+(3)-(4)]
+USER    Estimated Inhibition Constant, Ki   =    9.04 mM (millimolar)  [Temperature = 298.15 K]
+USER    
+USER    (1) Final Intermolecular Energy     =   -3.08 kcal/mol
+USER        vdW + Hbond + desolv Energy     =   -3.08 kcal/mol
+USER        Electrostatic Energy            =   +0.00 kcal/mol
+USER    (2) Final Total Internal Energy     =   -0.10 kcal/mol
+USER    (3) Torsional Free Energy           =   +0.30 kcal/mol
+USER    (4) Unbound System's Energy         =   -0.10 kcal/mol
+USER    
+USER    
+USER  
+USER    DPF = dpf/decoy_273.dpf
+USER    NEWDPF move	decoy_273.pdbqt
+USER    NEWDPF about	0.564000 -0.101000 1.322000
+USER    NEWDPF tran0	15.343479 -5.607429 19.097417
+USER    NEWDPF axisangle0	0.487427 0.513767 -0.706016 120.536025
+USER    NEWDPF quaternion0	0.423259 0.446132 -0.613072 0.495944
+USER    NEWDPF dihe0	63.80 
+USER  
+USER                              x       y       z    vdW   Elec        q     RMS 
+ATOM      1  C   UNL     1      16.317  -6.194  17.249 -0.49 -0.00    +0.010    22.900
+ATOM      2  C   UNL     1      16.674  -6.004  18.725 -0.49 +0.00    -0.013    22.900
+ATOM      3  C   UNL     1      15.944  -6.878  19.747 -0.63 -0.00    +0.010    22.900
+ATOM      4  C   UNL     1      15.611  -5.387  19.636 -0.47 -0.00    +0.003    22.900
+ATOM      5  C   UNL     1      14.272  -5.008  19.001 -0.41 -0.00    +0.119    22.900
+ATOM      6 CL   UNL     1      14.107  -3.212  18.975 -0.60 +0.00    -0.130    22.900
+TER
+ENDMDL
+MODEL       10
+USER    Run = 10
+USER    Cluster Rank = 2
+USER    Number of conformations in this cluster = 6
+USER  
+USER    RMSD from reference structure       = 23.156 A
+USER  
+USER    Estimated Free Energy of Binding    =   -2.75 kcal/mol  [=(1)+(2)+(3)-(4)]
+USER    Estimated Inhibition Constant, Ki   =    9.58 mM (millimolar)  [Temperature = 298.15 K]
+USER    
+USER    (1) Final Intermolecular Energy     =   -3.05 kcal/mol
+USER        vdW + Hbond + desolv Energy     =   -3.06 kcal/mol
+USER        Electrostatic Energy            =   +0.01 kcal/mol
+USER    (2) Final Total Internal Energy     =   -0.10 kcal/mol
+USER    (3) Torsional Free Energy           =   +0.30 kcal/mol
+USER    (4) Unbound System's Energy         =   -0.10 kcal/mol
+USER    
+USER    
+USER  
+USER    DPF = dpf/decoy_273.dpf
+USER    NEWDPF move	decoy_273.pdbqt
+USER    NEWDPF about	0.564000 -0.101000 1.322000
+USER    NEWDPF tran0	14.995021 -4.618810 19.780116
+USER    NEWDPF axisangle0	-0.987905 0.079045 0.133404 106.136254
+USER    NEWDPF quaternion0	-0.789682 0.063185 0.106636 0.600865
+USER    NEWDPF dihe0	24.85 
+USER  
+USER                              x       y       z    vdW   Elec        q     RMS 
+ATOM      1  C   UNL     1      14.797  -3.698  21.735 -0.54 -0.00    +0.010    23.156
+ATOM      2  C   UNL     1      14.776  -3.282  20.262 -0.44 +0.00    -0.013    23.156
+ATOM      3  C   UNL     1      13.691  -3.892  19.371 -0.50 +0.00    +0.010    23.156
+ATOM      4  C   UNL     1      15.147  -4.342  19.223 -0.42 -0.00    +0.003    23.156
+ATOM      5  C   UNL     1      15.511  -5.737  19.736 -0.48 -0.00    +0.119    23.156
+ATOM      6 CL   UNL     1      16.687  -6.505  18.605 -0.68 +0.01    -0.130    23.156
+TER
+ENDMDL
+
+
+AVSFLD: # AVS field file
+AVSFLD: #
+AVSFLD: # Created by AutoDock
+AVSFLD: #
+AVSFLD: ndim=2           # number of dimensions in the field
+AVSFLD: nspace=1         # number of physical coordinates
+AVSFLD: veclen=7         # vector size
+AVSFLD: dim1=6           # atoms
+AVSFLD: dim2=2           # conformations
+AVSFLD: data=Real       # data type (byte,integer,Real,double)
+AVSFLD: field=uniform    # field coordinate layout
+AVSFLD: label= x y z vdW Elec q RMS
+AVSFLD: variable 1 file = dpf/decoy_273.dlg.pdb filetype = ascii offset = 5 stride = 12
+AVSFLD: variable 2 file = dpf/decoy_273.dlg.pdb filetype = ascii offset = 6 stride = 12
+AVSFLD: variable 3 file = dpf/decoy_273.dlg.pdb filetype = ascii offset = 7 stride = 12
+AVSFLD: variable 4 file = dpf/decoy_273.dlg.pdb filetype = ascii offset = 8 stride = 12
+AVSFLD: variable 5 file = dpf/decoy_273.dlg.pdb filetype = ascii offset = 9 stride = 12
+AVSFLD: variable 6 file = dpf/decoy_273.dlg.pdb filetype = ascii offset = 10 stride = 12
+AVSFLD: variable 7 file = dpf/decoy_273.dlg.pdb filetype = ascii offset = 11 stride = 12
+AVSFLD: # end of file
+
+>>> Closing the docking parameter file (DPF)...
+This docking finished at:			2:42 11" p.m., 05/03/2026
+
+
+________________________________________________________________________________
+
+autodock4: Successful Completion on "DESKTOP-1RTACLB"
+
+Real= 47.12s,  CPU= 47.06s,  System= 0.05s
+________________________________________________________________________________
+

@@ -1,0 +1,1602 @@
+          AutoDock 4.2 Release 4.2.6   
+         (C) 1989-2012 The Scripps Research Institute
+        AutoDock comes with ABSOLUTELY NO WARRANTY.
+        AutoDock is free software, and you are welcome
+        to redistribute it under certain conditions;
+        for details type 'autodock4 -C'
+
+                     main.cc  $Revision: 1.213 $
+
+                   Compiled on Feb 20 2022 at 09:48:33
+
+
+This file was created at:			4:09 27" p.m., 05/03/2026
+                   on host:		"DESKTOP-1RTACLB"
+Current Working Directory = "/home/bosco/TCC_OFICIAL/tcc_bosco/dados/dud_e/HIVPR_550"
+
+      ________________________________________________________________
+
+                   SETTING UP DEFAULT PARAMETER LIBRARY
+      ________________________________________________________________
+
+
+Random number generator was seeded with values 28539, 1777835367.
+Docking parameter file (DPF) used for this docking:		dpf/decoy_275.dpf
+DPF> autodock_parameter_version 4.2       # used by autodock to validate parameter set
+
+	Autodock parameter version 4.2.
+DPF> outlev 1                             # diagnostic output level
+
+Output Level = 1  ADT-COMPATIBLE OUTPUT DURING DOCKING.
+DPF> intelec                              # calculate internal electrostatics
+
+Electrostatic energies will be calculated for all non-bonds between moving atoms.
+DPF> seed pid time                        # seeds for random generator
+
+Random number generator was seeded with values 28539, 1777835367.
+DPF> ligand_types A Br C HD N OA          # atoms types in ligand
+
+DPF> fld receptor_limpo.maps.fld          # grid_data_file
+
+Opening Grid Map Dimensions file:		receptor_limpo.maps.fld
+Grid Point Spacing =				0.375 Angstroms
+
+Even Number of User-specified Grid Points =	54 x-points
+						54 y-points
+						54 z-points
+
+Coordinates of Central Grid Point of Maps =	(20.816, 0.995, 12.621)
+Macromolecule file used to create Grid Maps =	receptor_limpo.pdbqt
+Grid Parameter file used to create Grid Maps =	grid.gpf
+Minimum coordinates in grid = (10.691, -9.130, 2.496)
+Maximum coordinates in grid = (30.941, 11.120, 22.746)
+
+DPF> map receptor_limpo.A.map             # atom-specific affinity map
+
+DPF> map receptor_limpo.Br.map            # atom-specific affinity map
+
+DPF> map receptor_limpo.C.map             # atom-specific affinity map
+
+DPF> map receptor_limpo.HD.map            # atom-specific affinity map
+
+DPF> map receptor_limpo.N.map             # atom-specific affinity map
+
+DPF> map receptor_limpo.OA.map            # atom-specific affinity map
+
+DPF> elecmap receptor_limpo.e.map         # electrostatics map
+
+DPF> desolvmap receptor_limpo.d.map       # desolvation map
+
+DPF> move decoy_275.pdbqt                 # small molecule
+
+1,4-interactions will be _ignored_ in the non-bonded internal energy calculation.
+
+Ligand PDBQT file = "decoy_275.pdbqt"
+
+INPUT LIGAND PDBQT FILE:
+________________________
+
+INPUT-LIGAND-PDBQT: REMARK  3 active torsions:
+INPUT-LIGAND-PDBQT: REMARK  status: ('A' for Active; 'I' for Inactive)
+INPUT-LIGAND-PDBQT: REMARK    1  A    between atoms: C_3  and  C_17 
+INPUT-LIGAND-PDBQT: REMARK    2  A    between atoms: C_4  and  N_8 
+INPUT-LIGAND-PDBQT: REMARK       I    between atoms: N_8  and  C_9 
+INPUT-LIGAND-PDBQT: REMARK    3  A    between atoms: C_9  and  C_11 
+INPUT-LIGAND-PDBQT: ROOT
+INPUT-LIGAND-PDBQT: HETATM    1  N   UNL     1       3.564  -0.665  -0.025  1.00  0.00    -0.324 N 
+INPUT-LIGAND-PDBQT: HETATM    2  C   UNL     1       3.551  -2.010  -0.118  1.00  0.00     0.253 C 
+INPUT-LIGAND-PDBQT: HETATM    3  O   UNL     1       2.503  -2.596  -0.283  1.00  0.00    -0.271 OA
+INPUT-LIGAND-PDBQT: HETATM    4  H   UNL     1       4.408  -0.190   0.030  1.00  0.00     0.169 HD
+INPUT-LIGAND-PDBQT: ENDROOT
+INPUT-LIGAND-PDBQT: BRANCH   1   5
+INPUT-LIGAND-PDBQT: HETATM    5  C   UNL     1       2.365   0.042  -0.008  1.00  0.00     0.053 A 
+INPUT-LIGAND-PDBQT: HETATM    6  C   UNL     1       2.281   1.304  -0.621  1.00  0.00     0.067 A 
+INPUT-LIGAND-PDBQT: HETATM    7  C   UNL     1       1.070   2.004  -0.596  1.00  0.00     0.022 A 
+INPUT-LIGAND-PDBQT: HETATM    8  C   UNL     1      -0.029   1.454   0.026  1.00  0.00     0.020 A 
+INPUT-LIGAND-PDBQT: HETATM    9  C   UNL     1       0.059   0.209   0.631  1.00  0.00     0.013 A 
+INPUT-LIGAND-PDBQT: HETATM   10  C   UNL     1       1.247  -0.495   0.615  1.00  0.00     0.049 A 
+INPUT-LIGAND-PDBQT: HETATM   11 BR   UNL     1      -1.460  -0.530   1.482  1.00  0.00    -0.051 Br
+INPUT-LIGAND-PDBQT: BRANCH   6  12
+INPUT-LIGAND-PDBQT: HETATM   12  C   UNL     1       3.458   1.884  -1.285  1.00  0.00     0.211 C 
+INPUT-LIGAND-PDBQT: HETATM   13  O   UNL     1       3.357   2.939  -1.896  1.00  0.00    -0.644 OA
+INPUT-LIGAND-PDBQT: HETATM   14  O   UNL     1       4.537   1.312  -1.226  1.00  0.00    -0.644 OA
+INPUT-LIGAND-PDBQT: ENDBRANCH   6  12
+INPUT-LIGAND-PDBQT: ENDBRANCH   1   5
+INPUT-LIGAND-PDBQT: BRANCH   2  15
+INPUT-LIGAND-PDBQT: HETATM   15  C   UNL     1       4.840  -2.784  -0.018  1.00  0.00     0.277 C 
+INPUT-LIGAND-PDBQT: HETATM   16  N   UNL     1       4.560  -4.218  -0.150  1.00  0.00    -0.062 N 
+INPUT-LIGAND-PDBQT: HETATM   17  C   UNL     1       5.818  -4.975  -0.130  1.00  0.00     0.233 C 
+INPUT-LIGAND-PDBQT: HETATM   18  H   UNL     1       3.976  -4.518   0.616  1.00  0.00     0.278 HD
+INPUT-LIGAND-PDBQT: HETATM   19  H   UNL     1       4.081  -4.387  -1.022  1.00  0.00     0.278 HD
+INPUT-LIGAND-PDBQT: HETATM   20  C   UNL     1       6.508  -4.787   1.222  1.00  0.00     0.027 C 
+INPUT-LIGAND-PDBQT: HETATM   21  C   UNL     1       6.803  -3.300   1.437  1.00  0.00     0.004 C 
+INPUT-LIGAND-PDBQT: HETATM   22  C   UNL     1       5.493  -2.511   1.339  1.00  0.00     0.043 C 
+INPUT-LIGAND-PDBQT: ENDBRANCH   2  15
+INPUT-LIGAND-PDBQT: TORSDOF 3
+________________________________________________________________________________
+
+Total charge on ligand                               =	+0.001 e
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  C_17 
+REMARK    2  A    between atoms: C_4  and  N_8 
+REMARK       I    between atoms: N_8  and  C_9 
+REMARK    3  A    between atoms: C_9  and  C_11 
+
+
+Number of Rotatable Bonds in Small Molecule =	3 torsions
+Number of atoms in ligand:  22
+
+Number of non-hydrogen atoms in ligand:  19
+
+Number of vibrational degrees of freedom of ligand:  60
+
+
+Number of torsional degrees of freedom = 3
+Estimated loss of torsional free energy upon binding = +0.8949 kcal/mol
+
+
+DPF> about 3.318 -1.219 0.001            # small molecule center
+
+Small molecule center of rotation =	(+3.318, -1.219, +0.001)
+
+DPF> tran0 random                         # initial coordinates/A or random
+
+Initial translation =			(28.475, 6.378, 17.557) Angstroms
+DPF> quaternion0 random                   # initial orientation
+
+Each run will begin with a new, random initial orientation.
+Initial quaternion,  (x,y,z,w) =	( -0.031, -0.329, 0.742, -0.583 ),
+DPF> dihe0 random                         # initial dihedrals (relative) or random
+
+DPF> torsdof 3                            # torsional degrees of freedom
+
+Number of torsional degrees of freedom = 3
+Free energy coefficient for torsional degrees of freedom = 0.2983, the factory default value.
+
+Estimated loss of torsional free energy upon binding = +0.8949 kcal/mol
+
+DPF> rmstol 2.0                           # cluster_tolerance/A
+
+Maximum RMS tolerance for conformational cluster analysis = 2.00 Angstroms
+DPF> extnrg 1000.0                        # external grid energy
+
+External grid energy (beyond grid map walls) = 1000.00
+
+DPF> e0max 0.0 10000                      # max initial energy; max number of retries
+
+Using user-specified maximum number of retries for simanneal initialization, 10000 retries.
+If the simanneal initial energy is greater than e0max, 0.000,
+then a new, random initial state will be created.
+
+DPF> ga_pop_size 150                      # number of individuals in population
+
+A population of 150 individuals will be used
+DPF> ga_num_evals 2500000                 # maximum number of energy evaluations
+
+There will be at most 2500000 function evaluations used.
+DPF> ga_num_generations 27000             # maximum number of generations
+
+The GA will run for at most 27000 generations.
+DPF> ga_elitism 1                         # number of top individuals to survive to next generation
+
+The 1 best will be preserved each GA generation.
+DPF> ga_mutation_rate 0.02                # rate of gene mutation
+
+The mutation rate is 0.020000.
+DPF> ga_crossover_rate 0.8                # rate of crossover
+
+The crossover rate is 0.800000.
+DPF> ga_window_size 10                    # 
+
+The GA's selection window is 10 generations.
+DPF> ga_cauchy_alpha 0.0                  # Alpha parameter of Cauchy distribution
+
+The alpha parameter (for the Cauchy distribution) is being set to 0.000000.
+DPF> ga_cauchy_beta 1.0                   # Beta parameter Cauchy distribution
+
+The beta parameter (for the Cauchy distribution) is being set to 1.000000.
+DPF> set_ga                               # set the above parameters for GA or LGA
+
+DPF> sw_max_its 300                       # iterations of Solis & Wets local search
+
+Solis & Wets algorithms will perform at most 300 iterations.
+DPF> sw_max_succ 4                        # consecutive successes before changing rho
+
+Solis & Wets algorithms expand rho every 4 in a row successes.
+DPF> sw_max_fail 4                        # consecutive failures before changing rho
+
+Solis & Wets algorithms contract rho every 4 in a row failures.
+DPF> sw_rho 1.0                           # size of local search space to sample
+
+rho is set to 1.000000.
+DPF> sw_lb_rho 0.01                       # lower bound on rho
+
+rho will never get smaller than 0.010000.
+DPF> ls_search_freq 0.06                  # probability of performing local search on individual
+
+Local search will be performed with frequency 0.060000.
+DPF> set_psw1                             # set the above pseudo-Solis & Wets parameters
+
+Creating a new Local Search object using the pseudo-Solis-Wets algorithm (pSW1) with the current settings.
+
+DPF> unbound_model extended               # state of unbound ligand
+
+autodock4: WARNING: Using autodock4.0 unbound extended model in autodock4.2!
+Computing the energy of the unbound state of the ligand,
+given the torsion tree defined in the ligand file.
+
+
+	BEGINNING COMPUTATION OF UNBOUND EXTENDED STATE USING LGA
+	_________________________________________________________
+
+
+Date:	Sun May  3 16:09:28 2026
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 1000000 energy evaluations.
+
+Final-Value: -764.393
+
+Finished Lamarckian Genetic Algorithm (LGA)
+4:09 31" p.m., 05/03/2026
+
+Total number of Energy Evaluations: 1000298
+Total number of Generations:        1114
+
+
+		Ligand Intramolecular Energy Analysis
+		=====================================
+
+Non-bond  Atom1-Atom2  Distance   Total        Elec     vdW        Hb     Desolv     Sol_fn   Type Dielectric
+________  ___________  ________   ______  _________  ________ ________  ________   ________   ____ __________
+      1       1-13      3.3260   +0.1801    +0.1982   -0.0297   +0.0000   +0.0117    +0.0863   1    14.780
+      2       1-14      3.4299   +0.1670    +0.1854   -0.0297   +0.0000   +0.0114    +0.0840   1    15.332
+      3       1-17      4.8042   -0.0399    -0.0312   -0.0136   +0.0000   +0.0049    +0.0543   1    23.513
+      4       1-18      3.9775   -0.0544    -0.0573   -0.0028   +0.0000   +0.0057    +0.0718   1    18.443
+      5       1-19      3.6702   -0.0668    -0.0687   -0.0044   +0.0000   +0.0063    +0.0786   1    16.677
+      6       1-20      5.3290   -0.0088    -0.0028   -0.0077   +0.0000   +0.0017    +0.0442   1    26.927
+      7       1-21      4.6220   -0.0151    -0.0006   -0.0165   +0.0000   +0.0020    +0.0580   1    22.357
+      8       2-7       4.7600   -0.0141    +0.0023   -0.0184   +0.0000   +0.0020    +0.0552   1    23.242
+      9       2-8       4.9836   -0.0112    +0.0019   -0.0149   +0.0000   +0.0018    +0.0508   1    24.663
+     10       2-9       4.1854   -0.0209    +0.0019   -0.0249   +0.0000   +0.0022    +0.0673   1    19.672
+     11       2-11      5.4293   -0.0212    -0.0040   -0.0188   +0.0000   +0.0017    +0.0424   1    27.603
+     12       2-12      4.1074   +0.0119    +0.0316   -0.0249   +0.0000   +0.0052    +0.0690   1    19.198
+     13       2-13      4.3789   -0.0921    -0.0834   -0.0199   +0.0000   +0.0111    +0.0631   1    20.847
+     14       2-14      4.7501   -0.0725    -0.0691   -0.0131   +0.0000   +0.0097    +0.0554   1    23.179
+     15       3-6       3.9631   -0.0383    -0.0117   -0.0280   +0.0000   +0.0014    +0.0722   1    18.351
+     16       3-7       4.8621   -0.0134    -0.0024   -0.0116   +0.0000   +0.0006    +0.0531   1    23.885
+     17       3-8       4.7863   -0.0143    -0.0023   -0.0126   +0.0000   +0.0006    +0.0546   1    23.409
+     18       3-9       3.7879   -0.0306    -0.0025   -0.0288   +0.0000   +0.0007    +0.0760   1    17.345
+     19       3-10      2.5435   +0.3276    -0.0225   +0.3485   +0.0000   +0.0016    +0.1030   1    10.813
+     20       3-11      4.7235   -0.0207    +0.0059   -0.0272   +0.0000   +0.0006    +0.0560   1    22.991
+     21       3-12      4.7613   -0.0355    -0.0241   -0.0130   +0.0000   +0.0017    +0.0552   1    23.242
+     22       3-13      5.0035   +0.0641    +0.0657   -0.0059   +0.0000   +0.0043    +0.0503   1    24.805
+     23       3-14      5.5571   +0.0519    +0.0515   -0.0031   +0.0000   +0.0035    +0.0402   1    28.458
+     24       3-17      4.1471   -0.0589    -0.0366   -0.0247   +0.0000   +0.0024    +0.0681   1    19.447
+     25       3-18      2.5131   -0.3904    -0.1312   +0.0000   -0.2655   +0.0063    +0.1036   1    10.666
+     26       3-19      2.7784   -0.2115    -0.1059   +0.0000   -0.1115   +0.0060    +0.0982   1    11.951
+     27       3-20      4.6946   -0.0174    -0.0032   -0.0140   +0.0000   -0.0002    +0.0565   1    22.823
+     28       3-21      4.5094   -0.0183    -0.0005   -0.0173   +0.0000   -0.0005    +0.0604   1    21.651
+     29       4-7       4.0288   +0.0039    +0.0023   -0.0040   +0.0000   +0.0056    +0.0707   1    18.742
+     30       4-8       4.7318   +0.0043    +0.0014   -0.0016   +0.0000   +0.0044    +0.0558   1    23.054
+     31       4-9       4.4216   +0.0037    +0.0011   -0.0024   +0.0000   +0.0049    +0.0622   1    21.109
+     32       4-11      6.0772   +0.0004    -0.0021   -0.0007   +0.0000   +0.0032    +0.0318   1    31.969
+     33       4-12      2.5867   +0.0589    +0.0584   -0.0076   +0.0000   +0.0081    +0.1021   1    11.016
+     34       4-13      3.0703   -0.1644    -0.1235   +0.0000   -0.0446   +0.0037    +0.0920   1    13.411
+     35       4-14      2.9049   -0.2092    -0.1390   +0.0000   -0.0740   +0.0039    +0.0955   1    12.582
+     36       4-16      3.9151   -0.0061    -0.0069   -0.0031   +0.0000   +0.0039    +0.0732   1    18.072
+     37       4-17      4.8775   +0.0186    +0.0157   -0.0013   +0.0000   +0.0042    +0.0528   1    23.988
+     38       4-18      4.4464   +0.0231    +0.0232   -0.0001   +0.0000   +0.0000    +0.0617   1    21.262
+     39       4-19      3.9838   +0.0297    +0.0298   -0.0002   +0.0000   +0.0000    +0.0717   1    18.466
+     40       4-20      5.3772   +0.0042    +0.0015   -0.0007   +0.0000   +0.0034    +0.0433   1    27.256
+     41       4-21      4.5271   +0.0030    +0.0003   -0.0021   +0.0000   +0.0048    +0.0600   1    21.759
+     42       4-22      3.3754   +0.0048    +0.0067   -0.0087   +0.0000   +0.0068    +0.0852   1    15.032
+     43       5-16      4.7599   -0.0173    -0.0014   -0.0143   +0.0000   -0.0017    +0.0552   1    23.242
+     44       5-17      6.0563   -0.0008    +0.0030   -0.0051   +0.0000   +0.0013    +0.0321   1    31.829
+     45       5-18      4.9412   +0.0106    +0.0057   -0.0012   +0.0000   +0.0062    +0.0516   1    24.398
+     46       5-19      4.7046   +0.0115    +0.0064   -0.0016   +0.0000   +0.0067    +0.0563   1    22.886
+     47       5-20      6.5808   -0.0037    +0.0003   -0.0031   +0.0000   -0.0009    +0.0249   1    35.418
+     48       5-21      5.8911   -0.0074    +0.0001   -0.0060   +0.0000   -0.0015    +0.0347   1    30.707
+     49       5-22      4.4580   -0.0240    +0.0011   -0.0233   +0.0000   -0.0018    +0.0615   1    21.327
+     50       6-15      4.8746   -0.0059    +0.0074   -0.0165   +0.0000   +0.0032    +0.0529   1    23.968
+     51       6-16      5.8859   -0.0063    -0.0011   -0.0043   +0.0000   -0.0009    +0.0348   1    30.671
+     52       6-17      7.1221   +0.0016    +0.0026   -0.0019   +0.0000   +0.0008    +0.0187   1    39.127
+     53       6-18      6.1847   +0.0076    +0.0043   -0.0003   +0.0000   +0.0036    +0.0302   1    32.718
+     54       6-19      5.6978   +0.0092    +0.0052   -0.0005   +0.0000   +0.0045    +0.0378   1    29.392
+     55       6-20      7.7482   -0.0013    +0.0003   -0.0011   +0.0000   -0.0004    +0.0130   1    43.327
+     56       6-21      7.0120   -0.0028    +0.0000   -0.0021   +0.0000   -0.0008    +0.0198   1    38.375
+     57       6-22      5.6601   -0.0076    +0.0008   -0.0075   +0.0000   -0.0010    +0.0384   1    29.151
+     58       7-15      6.1325   -0.0019    +0.0014   -0.0047   +0.0000   +0.0014    +0.0310   1    32.354
+     59       7-16      7.0711   -0.0024    -0.0002   -0.0014   +0.0000   -0.0007    +0.0192   1    38.783
+     60       7-17      8.3778   +0.0009    +0.0006   +0.0000   +0.0000   +0.0003    +0.0088   1    47.380
+     61       7-18      7.2565   +0.0029    +0.0010   -0.0001   +0.0000   +0.0021    +0.0173   1    40.040
+     62       7-19      6.8543   +0.0035    +0.0011   -0.0002   +0.0000   +0.0026    +0.0216   1    37.298
+     63       7-20      8.9882   -0.0002    +0.0001   +0.0000   +0.0000   -0.0003    +0.0059   1    51.116
+     64       7-21      8.2682   -0.0005    +0.0000   +0.0000   +0.0000   -0.0005    +0.0095   1    46.691
+     65       7-22      6.8526   -0.0031    +0.0002   -0.0024   +0.0000   -0.0009    +0.0216   1    37.283
+     66       8-13      4.4800   -0.0150    -0.0063   -0.0178   +0.0000   +0.0090    +0.0610   1    21.478
+     67       8-14      4.4420   -0.0158    -0.0064   -0.0186   +0.0000   +0.0091    +0.0618   1    21.240
+     68       8-15      6.4552   -0.0011    +0.0012   -0.0035   +0.0000   +0.0012    +0.0265   1    34.564
+     69       8-16      7.2973   -0.0020    -0.0002   -0.0012   +0.0000   -0.0006    +0.0169   1    40.316
+     70       8-17      8.6851   +0.0007    +0.0005   +0.0000   +0.0000   +0.0002    +0.0072   1    49.289
+     71       8-18      7.2921   +0.0028    +0.0009   -0.0001   +0.0000   +0.0020    +0.0170   1    40.272
+     72       8-19      7.1433   +0.0030    +0.0009   -0.0001   +0.0000   +0.0022    +0.0185   1    39.261
+     73       8-20      9.2018   -0.0002    +0.0001   +0.0000   +0.0000   -0.0002    +0.0050   1    52.358
+     74       8-21      8.5406   -0.0004    +0.0000   +0.0000   +0.0000   -0.0004    +0.0079   1    48.407
+     75       8-22      7.0439   -0.0027    +0.0001   -0.0020   +0.0000   -0.0008    +0.0195   1    38.587
+     76       9-13      4.9713   -0.0060    -0.0032   -0.0103   +0.0000   +0.0075    +0.0510   1    24.581
+     77       9-14      4.9719   -0.0060    -0.0032   -0.0102   +0.0000   +0.0074    +0.0509   1    24.602
+     78       9-15      5.6658   -0.0049    +0.0010   -0.0074   +0.0000   +0.0016    +0.0383   1    29.188
+     79       9-16      6.4326   -0.0037    -0.0002   -0.0025   +0.0000   -0.0011    +0.0268   1    34.414
+     80       9-17      7.8431   -0.0003    +0.0004   -0.0011   +0.0000   +0.0003    +0.0123   1    43.947
+     81       9-18      6.2838   +0.0040    +0.0008   -0.0003   +0.0000   +0.0034    +0.0288   1    33.387
+     82       9-19      6.3867   +0.0038    +0.0008   -0.0002   +0.0000   +0.0033    +0.0274   1    34.097
+     83       9-20      8.2525   -0.0004    +0.0000   +0.0000   +0.0000   -0.0005    +0.0096   1    46.595
+     84       9-21      7.6554   -0.0020    +0.0000   -0.0012   +0.0000   -0.0008    +0.0138   1    42.709
+     85       9-22      6.1289   -0.0060    +0.0001   -0.0047   +0.0000   -0.0014    +0.0310   1    32.336
+     86      10-13      4.4538   -0.0245    -0.0155   -0.0183   +0.0000   +0.0094    +0.0616   1    21.305
+     87      10-14      4.4933   -0.0234    -0.0152   -0.0175   +0.0000   +0.0093    +0.0607   1    21.565
+     88      10-15      4.2911   -0.0140    +0.0073   -0.0249   +0.0000   +0.0035    +0.0650   1    20.318
+     89      10-16      5.1163   -0.0123    -0.0011   -0.0097   +0.0000   -0.0015    +0.0482   1    25.529
+     90      10-17      6.5007   +0.0000    +0.0024   -0.0033   +0.0000   +0.0010    +0.0259   1    34.878
+     91      10-18      5.0190   +0.0100    +0.0051   -0.0011   +0.0000   +0.0060    +0.0500   1    24.906
+     92      10-19      5.1415   +0.0096    +0.0048   -0.0009   +0.0000   +0.0057    +0.0477   1    25.688
+     93      10-20      6.8955   -0.0029    +0.0002   -0.0023   +0.0000   -0.0008    +0.0211   1    37.578
+     94      10-21      6.2936   -0.0053    +0.0000   -0.0040   +0.0000   -0.0013    +0.0287   1    33.455
+     95      10-22      4.7736   -0.0190    +0.0009   -0.0182   +0.0000   -0.0017    +0.0549   1    23.325
+     96      11-13      6.8312   +0.0069    +0.0060   -0.0032   +0.0000   +0.0040    +0.0219   1    37.142
+     97      11-14      6.8318   +0.0069    +0.0060   -0.0032   +0.0000   +0.0040    +0.0219   1    37.142
+     98      11-15      6.8337   -0.0065    -0.0026   -0.0050   +0.0000   +0.0011    +0.0218   1    37.158
+     99      11-16      7.4092   -0.0025    +0.0005   -0.0022   +0.0000   -0.0008    +0.0159   1    41.060
+    100      11-17      8.8214   -0.0011    -0.0013   +0.0000   +0.0000   +0.0002    +0.0066   1    50.122
+    101      11-18      7.0185   +0.0002    -0.0025   -0.0003   +0.0000   +0.0030    +0.0198   1    38.420
+    102      11-19      7.4419   -0.0000    -0.0022   -0.0002   +0.0000   +0.0024    +0.0156   1    41.286
+    103      11-20      9.0868   -0.0005    -0.0001   +0.0000   +0.0000   -0.0004    +0.0055   1    51.694
+    104      11-21      8.6017   -0.0006    -0.0000   +0.0000   +0.0000   -0.0006    +0.0076   1    48.779
+    105      11-22      7.0892   -0.0055    -0.0004   -0.0040   +0.0000   -0.0011    +0.0190   1    38.903
+    106      12-15      5.0585   +0.0118    +0.0215   -0.0138   +0.0000   +0.0041    +0.0493   1    25.148
+    107      12-16      6.1090   -0.0069    -0.0031   -0.0034   +0.0000   -0.0004    +0.0313   1    32.197
+    108      12-17      7.1591   +0.0075    +0.0081   -0.0018   +0.0000   +0.0012    +0.0183   1    39.380
+    109      12-18      6.6212   +0.0143    +0.0116   -0.0002   +0.0000   +0.0029    +0.0244   1    35.694
+    110      12-19      5.8564   +0.0191    +0.0153   -0.0004   +0.0000   +0.0042    +0.0352   1    30.472
+    111      12-20      7.8744   -0.0004    +0.0008   -0.0010   +0.0000   -0.0001    +0.0121   1    44.155
+    112      12-21      7.1005   -0.0021    +0.0001   -0.0019   +0.0000   -0.0003    +0.0189   1    38.978
+    113      12-22      5.9461   -0.0034    +0.0023   -0.0056   +0.0000   -0.0001    +0.0338   1    31.083
+    114      13-15      5.2033   -0.0608    -0.0613   -0.0079   +0.0000   +0.0084    +0.0465   1    26.104
+    115      13-16      6.0421   +0.0103    +0.0097   -0.0022   +0.0000   +0.0028    +0.0323   1    31.740
+    116      13-17      7.0345   -0.0238    -0.0259   -0.0013   +0.0000   +0.0034    +0.0196   1    38.526
+    117      13-18      6.6412   -0.0337    -0.0351   +0.0000   -0.0000   +0.0015    +0.0241   1    35.840
+    118      13-19      5.6103   -0.0494    -0.0517   +0.0000   -0.0001   +0.0024    +0.0393   1    28.815
+    119      13-20      7.9526   -0.0013    -0.0023   -0.0006   +0.0000   +0.0015    +0.0115   1    44.658
+    120      13-21      7.3617   +0.0007    -0.0004   -0.0010   +0.0000   +0.0021    +0.0163   1    40.747
+    121      13-22      6.3227   -0.0047    -0.0061   -0.0025   +0.0000   +0.0039    +0.0283   1    33.659
+    122      14-15      5.5146   -0.0518    -0.0536   -0.0056   +0.0000   +0.0074    +0.0409   1    28.174
+    123      14-16      6.7190   +0.0085    +0.0076   -0.0011   +0.0000   +0.0020    +0.0232   1    36.369
+    124      14-17      7.6322   -0.0199    -0.0216   -0.0008   +0.0000   +0.0024    +0.0140   1    42.560
+    125      14-18      7.2809   -0.0275    -0.0286   +0.0000   -0.0000   +0.0010    +0.0171   1    40.200
+    126      14-19      6.5900   -0.0343    -0.0358   +0.0000   -0.0000   +0.0015    +0.0248   1    35.484
+    127      14-20      8.1975   -0.0008    -0.0021   +0.0000   +0.0000   +0.0013    +0.0099   1    46.244
+    128      14-21      7.2436   +0.0008    -0.0004   -0.0011   +0.0000   +0.0022    +0.0175   1    39.953
+    129      14-22      6.1877   -0.0051    -0.0064   -0.0028   +0.0000   +0.0041    +0.0302   1    32.735
+                                ________   ________  ________  ________  ________
+Total                            -1.1162    -0.4851   -0.4616    -0.4958   +0.3263
+                                ________  ________  ________  ________ ________
+                                   Total       Elec       vdW        Hb    Desolv
+
+
+	Per-atom Intramolecular Energy Analysis
+	=======================================
+
+Atom Type   Total     Elec       vdW        Hb     Desolv 
+____ ___  ________  ________  ________  ________  ________
+   1  N    +0.0811   +0.1114   -0.0522   +0.0000   +0.0218
+   2  C    -0.1100   -0.0594   -0.0675   +0.0000   +0.0168
+   3  OA   -0.2029   -0.1099   +0.0811   -0.1885   +0.0144
+   4  HD   -0.1126   -0.0655   -0.0162   -0.0593   +0.0284
+   5  A    -0.0156   +0.0076   -0.0272   +0.0000   +0.0041
+   6  A    -0.0219   +0.0040   -0.0311   +0.0000   +0.0053
+   7  A    -0.0122   +0.0032   -0.0214   +0.0000   +0.0060
+   8  A    -0.0260   -0.0040   -0.0361   +0.0000   +0.0141
+   9  A    -0.0347   -0.0015   -0.0470   +0.0000   +0.0138
+  10  A    +0.1229   -0.0168   +0.1241   +0.0000   +0.0156
+  11  Br   -0.0221   +0.0017   -0.0324   +0.0000   +0.0086
+  12  C    +0.0376   +0.0613   -0.0369   +0.0000   +0.0133
+  13  OA   -0.1068   -0.0675   -0.0602   -0.0224   +0.0433
+  14  OA   -0.1156   -0.0654   -0.0534   -0.0370   +0.0402
+  15  C    -0.0676   -0.0389   -0.0446   +0.0000   +0.0159
+  16  N    -0.0203   +0.0018   -0.0227   +0.0000   +0.0005
+  17  C    -0.0577   -0.0416   -0.0274   +0.0000   +0.0113
+  18  HD   -0.2152   -0.1011   -0.0032   -0.1328   +0.0219
+  19  HD   -0.1363   -0.0999   -0.0044   -0.0558   +0.0239
+  20  C    -0.0169   -0.0037   -0.0153   +0.0000   +0.0021
+  21  C    -0.0251   -0.0007   -0.0265   +0.0000   +0.0021
+  22  C    -0.0382   -0.0003   -0.0409   +0.0000   +0.0029
+
+
+Total Intramolecular Interaction Energy   = -1.116 kcal/mol
+
+
+The internal energy of the unbound extended state was computed to be -1.116 kcal/mol
+
+NOTE:   The AutoDock internal energy of the "extended" state was negative.
+
+NOTE:   The unbound state was set to the "extended" state.
+
+
+
+The internal energy of the unbound state was set to -1.116 kcal/mol
+
+
+
+	FINAL UNBOUND STATE
+	___________________
+
+
+Detailed state:  trans 12.263 9.796 9.956 quatxyzw 0.178493 0.280607 0.248914 0.909638 center 3.318 -1.219 0.001 ntor 3 -88.9184 31.8839 -6.2839
+State:	 12.263   9.796   9.956   0.430  0.676  0.599 49.089    -88.92   31.88   -6.28
+
+UNBOUND: MODEL        0
+UNBOUND: USER    Run = 0
+UNBOUND: USER    DPF = dpf/decoy_275.dpf
+UNBOUND: USER  
+UNBOUND: USER    (1) Final Intermolecular Energy     =   +0.00 kcal/mol
+UNBOUND: USER        vdW + Hbond + desolv Energy     =   +0.00 kcal/mol
+UNBOUND: USER        Electrostatic Energy            =   +0.00 kcal/mol
+UNBOUND: USER    (2) Final Total Internal Energy     =   -1.12 kcal/mol
+UNBOUND: USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+UNBOUND: USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+UNBOUND: USER    
+UNBOUND: USER    
+UNBOUND: USER    NEWDPF move decoy_275.pdbqt
+UNBOUND: USER    NEWDPF about 3.318000 -1.219000 0.001000
+UNBOUND: USER    NEWDPF tran0 12.263272 9.795530 9.955644
+UNBOUND: USER    NEWDPF quaternion0 0.178493 0.280607 0.248914 0.909638
+UNBOUND: USER    NEWDPF axisangle0 0.429688 0.675509 0.599213 49.089162
+UNBOUND: USER    NEWDPF quat0 0.429688 0.675509 0.599213 49.089162
+UNBOUND: USER    NEWDPF dihe0 -88.92 31.88 -6.28 
+UNBOUND: USER  keepresnum = 1 
+UNBOUND: USER  
+UNBOUND: REMARK  3 active torsions:
+UNBOUND: REMARK  status: ('A' for Active; 'I' for Inactive)
+UNBOUND: REMARK    1  A    between atoms: C_3  and  C_17 
+UNBOUND: REMARK    2  A    between atoms: C_4  and  N_8 
+UNBOUND: REMARK       I    between atoms: N_8  and  C_9 
+UNBOUND: REMARK    3  A    between atoms: C_9  and  C_11 
+UNBOUND: USER                              x       y       z     vdW  Elec       q    Type
+UNBOUND: USER                           _______ _______ _______ _____ _____    ______ ____
+UNBOUND: ROOT
+UNBOUND: ATOM      1  N   UNL     1      12.757  10.147   9.980 +0.00 +0.00    -0.324 N 
+UNBOUND: ATOM      2  C   UNL     1      12.043   9.016  10.149 +0.00 +0.00    +0.253 C 
+UNBOUND: ATOM      3  O   UNL     1      11.036   8.832   9.501 +0.00 +0.00    -0.271 OA
+UNBOUND: ATOM      4  H   UNL     1      13.603  10.261  10.441 +0.00 +0.00    +0.169 HD
+UNBOUND: ENDROOT
+UNBOUND: BRANCH   1   5
+UNBOUND: ATOM      5  C   UNL     1      12.280  11.152   9.144 +0.00 +0.00    +0.053 A 
+UNBOUND: ATOM      6  C   UNL     1      13.178  12.008   8.485 +0.00 +0.00    +0.067 A 
+UNBOUND: ATOM      7  C   UNL     1      12.685  13.014   7.648 +0.00 +0.00    +0.022 A 
+UNBOUND: ATOM      8  C   UNL     1      11.326  13.159   7.474 +0.00 +0.00    +0.020 A 
+UNBOUND: ATOM      9  C   UNL     1      10.443  12.313   8.129 +0.00 +0.00    +0.013 A 
+UNBOUND: ATOM     10  C   UNL     1      10.914  11.314   8.958 +0.00 +0.00    +0.049 A 
+UNBOUND: ATOM     11 BR   UNL     1       8.580  12.527   7.880 +0.00 +0.00    -0.051 Br
+UNBOUND: BRANCH   6  12
+UNBOUND: ATOM     12  C   UNL     1      14.628  11.846   8.673 +0.00 +0.00    +0.211 C 
+UNBOUND: ATOM     13  O   UNL     1      15.250  11.057   7.975 +0.00 +0.00    -0.644 OA
+UNBOUND: ATOM     14  O   UNL     1      15.211  12.500   9.525 +0.00 +0.00    -0.644 OA
+UNBOUND: ENDBRANCH   6  12
+UNBOUND: ENDBRANCH   1   5
+UNBOUND: BRANCH   2  15
+UNBOUND: ATOM     15  C   UNL     1      12.500   7.979  11.143 +0.00 +0.00    +0.277 C 
+UNBOUND: ATOM     16  N   UNL     1      12.120   6.644  10.665 +0.00 +0.00    -0.062 N 
+UNBOUND: ATOM     17  C   UNL     1      12.626   5.622  11.589 +0.00 +0.00    +0.233 C 
+UNBOUND: ATOM     18  H   UNL     1      11.114   6.580  10.613 +0.00 +0.00    +0.278 HD
+UNBOUND: ATOM     19  H   UNL     1      12.513   6.492   9.748 +0.00 +0.00    +0.278 HD
+UNBOUND: ATOM     20  C   UNL     1      11.971   5.799  12.960 +0.00 +0.00    +0.027 C 
+UNBOUND: ATOM     21  C   UNL     1      12.305   7.190  13.504 +0.00 +0.00    +0.004 C 
+UNBOUND: ATOM     22  C   UNL     1      11.839   8.247  12.497 +0.00 +0.00    +0.043 C 
+UNBOUND: ENDBRANCH   2  15
+UNBOUND: TORSDOF 3
+UNBOUND: TER
+UNBOUND: ENDMDL
+________________________________________________________________________________
+
+DPF> ga_run 10                            # do this many hybrid GA-LS runs
+
+centering ligand on specified point: 3.318 -1.219 0.001
+Furthest true ligand atom from "about" center is 5.049 Angstroms (maxrad).
+Number of requested GA dockings = 10 runs
+Unbound model to be used is 'extended' [AutoDock 4.0 default].
+
+	BEGINNING GENETIC ALGORITHM DOCKING 1 of 10
+Run: 1 Seed: 1583253969 523934167 [ Run 1 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -9.117
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 20.415 -5.956 14.887 quatxyzw 0.013600 -0.121905 -0.903625 -0.410385 center 3.318 -1.219 0.001 ntor 3 170.3245 154.2609 29.7823
+State:	 20.415  -5.956  14.887   0.015 -0.134 -0.991 -131.542    170.32  154.26   29.78
+
+DOCKED: MODEL        1
+DOCKED: USER    Run = 1
+DOCKED: USER    DPF = dpf/decoy_275.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -7.11 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    6.18 uM (micromolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -7.47 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -6.51 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   -0.96 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -1.65 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_275.pdbqt
+DOCKED: USER    NEWDPF about 3.318000 -1.219000 0.001000
+DOCKED: USER    NEWDPF tran0 20.415071 -5.956318 14.886766
+DOCKED: USER    NEWDPF quaternion0 0.013600 -0.121905 -0.903625 -0.410385
+DOCKED: USER    NEWDPF axisangle0 0.014913 -0.133681 -0.990912 -131.541952
+DOCKED: USER    NEWDPF quat0 0.014913 -0.133681 -0.990912 -131.541952
+DOCKED: USER    NEWDPF dihe0 170.32 154.26 29.78 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  3 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_3  and  C_17 
+DOCKED: REMARK    2  A    between atoms: C_4  and  N_8 
+DOCKED: REMARK       I    between atoms: N_8  and  C_9 
+DOCKED: REMARK    3  A    between atoms: C_9  and  C_11 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  N   UNL     1      20.664  -6.496  15.008 -0.07 +0.07    -0.324 N 
+DOCKED: ATOM      2  C   UNL     1      19.691  -5.654  14.606 -0.11 -0.08    +0.253 C 
+DOCKED: ATOM      3  O   UNL     1      19.974  -4.536  14.231 -0.12 +0.13    -0.271 OA
+DOCKED: ATOM      4  H   UNL     1      20.449  -7.414  15.235 -0.35 -0.06    +0.169 HD
+DOCKED: ENDROOT
+DOCKED: BRANCH   1   5
+DOCKED: ATOM      5  C   UNL     1      21.979  -6.047  15.098 -0.24 -0.01    +0.053 A 
+DOCKED: ATOM      6  C   UNL     1      22.969  -6.589  14.260 -0.28 +0.00    +0.067 A 
+DOCKED: ATOM      7  C   UNL     1      24.286  -6.129  14.361 -0.30 +0.00    +0.022 A 
+DOCKED: ATOM      8  C   UNL     1      24.604  -5.151  15.277 -0.46 -0.00    +0.020 A 
+DOCKED: ATOM      9  C   UNL     1      23.624  -4.620  16.103 -0.38 -0.00    +0.013 A 
+DOCKED: ATOM     10  C   UNL     1      22.319  -5.063  16.016 -0.26 -0.01    +0.049 A 
+DOCKED: ATOM     11 BR   UNL     1      24.080  -3.279  17.357 -0.72 +0.01    -0.051 Br
+DOCKED: BRANCH   6  12
+DOCKED: ATOM     12  C   UNL     1      22.621  -7.631  13.283 -0.21 +0.08    +0.211 C 
+DOCKED: ATOM     13  O   UNL     1      21.552  -8.220  13.371 -0.36 -0.20    -0.644 OA
+DOCKED: ATOM     14  O   UNL     1      23.400  -7.909  12.382 -0.40 -0.57    -0.644 OA
+DOCKED: ENDBRANCH   6  12
+DOCKED: ENDBRANCH   1   5
+DOCKED: BRANCH   2  15
+DOCKED: ATOM     15  C   UNL     1      18.253  -6.103  14.621 -0.12 -0.08    +0.277 C 
+DOCKED: ATOM     16  N   UNL     1      18.196  -7.564  14.501 -0.23 +0.02    -0.062 N 
+DOCKED: ATOM     17  C   UNL     1      16.803  -8.017  14.591 -0.27 -0.05    +0.233 C 
+DOCKED: ATOM     18  H   UNL     1      18.583  -7.843  13.612 +0.13 -0.07    +0.278 HD
+DOCKED: ATOM     19  H   UNL     1      18.734  -7.982  15.246 -0.46 -0.12    +0.278 HD
+DOCKED: ATOM     20  C   UNL     1      16.003  -7.451  13.417 -0.42 -0.02    +0.027 C 
+DOCKED: ATOM     21  C   UNL     1      16.046  -5.921  13.466 -0.52 -0.00    +0.004 C 
+DOCKED: ATOM     22  C   UNL     1      17.508  -5.462  13.448 -0.35 -0.01    +0.043 C 
+DOCKED: ENDBRANCH   2  15
+DOCKED: TORSDOF 3
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 2 of 10
+Run: 2 Seed: 1885951257 1644615806 [ Run 2 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -9.759
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 21.714 0.193 17.325 quatxyzw 0.283396 -0.737087 -0.565818 -0.237150 center 3.318 -1.219 0.001 ntor 3 25.5429 -44.9070 -91.4754
+State:	 21.714   0.193  17.325   0.292 -0.759 -0.582 -152.563     25.54  -44.91  -91.48
+
+DOCKED: MODEL        2
+DOCKED: USER    Run = 2
+DOCKED: USER    DPF = dpf/decoy_275.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -7.75 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    2.09 uM (micromolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -7.85 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -5.84 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   -2.01 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -1.91 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_275.pdbqt
+DOCKED: USER    NEWDPF about 3.318000 -1.219000 0.001000
+DOCKED: USER    NEWDPF tran0 21.714229 0.192911 17.324602
+DOCKED: USER    NEWDPF quaternion0 0.283396 -0.737087 -0.565818 -0.237150
+DOCKED: USER    NEWDPF axisangle0 0.291717 -0.758731 -0.582433 -152.563219
+DOCKED: USER    NEWDPF quat0 0.291717 -0.758731 -0.582433 -152.563219
+DOCKED: USER    NEWDPF dihe0 25.54 -44.91 -91.48 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  3 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_3  and  C_17 
+DOCKED: REMARK    2  A    between atoms: C_4  and  N_8 
+DOCKED: REMARK       I    between atoms: N_8  and  C_9 
+DOCKED: REMARK    3  A    between atoms: C_9  and  C_11 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  N   UNL     1      21.470   0.116  17.875 -0.07 +0.17    -0.324 N 
+DOCKED: ATOM      2  C   UNL     1      21.743  -0.208  16.595 -0.21 -0.23    +0.253 C 
+DOCKED: ATOM      3  O   UNL     1      22.703   0.279  16.038 -0.29 +0.33    -0.271 OA
+DOCKED: ATOM      4  H   UNL     1      20.749  -0.330  18.346 +0.07 -0.07    +0.169 HD
+DOCKED: ENDROOT
+DOCKED: BRANCH   1   5
+DOCKED: ATOM      5  C   UNL     1      22.225   1.092  18.521 -0.20 -0.02    +0.053 A 
+DOCKED: ATOM      6  C   UNL     1      21.593   2.214  19.085 -0.22 -0.02    +0.067 A 
+DOCKED: ATOM      7  C   UNL     1      22.364   3.187  19.731 -0.33 -0.00    +0.022 A 
+DOCKED: ATOM      8  C   UNL     1      23.731   3.039  19.810 -0.25 -0.00    +0.020 A 
+DOCKED: ATOM      9  C   UNL     1      24.350   1.931  19.251 -0.38 -0.00    +0.013 A 
+DOCKED: ATOM     10  C   UNL     1      23.604   0.962  18.610 -0.26 -0.01    +0.049 A 
+DOCKED: ATOM     11 BR   UNL     1      26.228   1.746  19.368 -0.96 +0.02    -0.051 Br
+DOCKED: BRANCH   6  12
+DOCKED: ATOM     12  C   UNL     1      20.133   2.363  18.998 -0.14 -0.05    +0.211 C 
+DOCKED: ATOM     13  O   UNL     1      19.622   3.466  19.136 -0.55 -0.09    -0.644 OA
+DOCKED: ATOM     14  O   UNL     1      19.430   1.385  18.787 +0.06 +0.21    -0.644 OA
+DOCKED: ENDBRANCH   6  12
+DOCKED: ENDBRANCH   1   5
+DOCKED: BRANCH   2  15
+DOCKED: ATOM     15  C   UNL     1      20.854  -1.176  15.858 -0.17 -0.30    +0.277 C 
+DOCKED: ATOM     16  N   UNL     1      20.574  -0.657  14.515 -0.42 +0.13    -0.062 N 
+DOCKED: ATOM     17  C   UNL     1      19.772  -1.629  13.762 -0.26 -0.39    +0.233 C 
+DOCKED: ATOM     18  H   UNL     1      20.065   0.211  14.590 -0.34 -0.73    +0.278 HD
+DOCKED: ATOM     19  H   UNL     1      21.444  -0.493  14.030 -0.32 -0.87    +0.278 HD
+DOCKED: ATOM     20  C   UNL     1      18.418  -1.818  14.449 -0.18 -0.04    +0.027 C 
+DOCKED: ATOM     21  C   UNL     1      18.641  -2.333  15.873 -0.24 -0.00    +0.004 C 
+DOCKED: ATOM     22  C   UNL     1      19.542  -1.348  16.626 -0.19 -0.03    +0.043 C 
+DOCKED: ENDBRANCH   2  15
+DOCKED: TORSDOF 3
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 3 of 10
+Run: 3 Seed: 1597151043 1105896214 [ Run 3 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -9.830
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 23.169 -1.610 17.149 quatxyzw 0.241507 -0.392105 -0.832226 -0.308752 center 3.318 -1.219 0.001 ntor 3 163.6647 -17.8346 9.4051
+State:	 23.169  -1.610  17.149   0.254 -0.412 -0.875 -144.032    163.66  -17.83    9.41
+
+DOCKED: MODEL        3
+DOCKED: USER    Run = 3
+DOCKED: USER    DPF = dpf/decoy_275.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -7.82 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    1.86 uM (micromolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -7.89 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -5.77 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   -2.13 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -1.94 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_275.pdbqt
+DOCKED: USER    NEWDPF about 3.318000 -1.219000 0.001000
+DOCKED: USER    NEWDPF tran0 23.168654 -1.610294 17.148890
+DOCKED: USER    NEWDPF quaternion0 0.241507 -0.392105 -0.832226 -0.308752
+DOCKED: USER    NEWDPF axisangle0 0.253913 -0.412247 -0.874975 -144.031930
+DOCKED: USER    NEWDPF quat0 0.253913 -0.412247 -0.874975 -144.031930
+DOCKED: USER    NEWDPF dihe0 163.66 -17.83 9.41 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  3 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_3  and  C_17 
+DOCKED: REMARK    2  A    between atoms: C_4  and  N_8 
+DOCKED: REMARK       I    between atoms: N_8  and  C_9 
+DOCKED: REMARK    3  A    between atoms: C_9  and  C_11 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  N   UNL     1      23.195  -2.074  17.539 -0.07 +0.12    -0.324 N 
+DOCKED: ATOM      2  C   UNL     1      22.827  -1.437  16.409 -0.17 -0.21    +0.253 C 
+DOCKED: ATOM      3  O   UNL     1      23.469  -0.489  16.012 -0.25 +0.32    -0.271 OA
+DOCKED: ATOM      4  H   UNL     1      22.729  -2.879  17.816 +0.09 -0.04    +0.169 HD
+DOCKED: ENDROOT
+DOCKED: BRANCH   1   5
+DOCKED: ATOM      5  C   UNL     1      24.244  -1.577  18.307 -0.25 -0.01    +0.053 A 
+DOCKED: ATOM      6  C   UNL     1      25.221  -2.450  18.816 -0.36 -0.01    +0.067 A 
+DOCKED: ATOM      7  C   UNL     1      26.269  -1.937  19.588 -0.45 -0.00    +0.022 A 
+DOCKED: ATOM      8  C   UNL     1      26.338  -0.585  19.841 -0.37 -0.00    +0.020 A 
+DOCKED: ATOM      9  C   UNL     1      25.371   0.272  19.338 -0.36 -0.00    +0.013 A 
+DOCKED: ATOM     10  C   UNL     1      24.330  -0.218  18.575 -0.25 -0.01    +0.049 A 
+DOCKED: ATOM     11 BR   UNL     1      25.481   2.126  19.698 -0.92 +0.02    -0.051 Br
+DOCKED: BRANCH   6  12
+DOCKED: ATOM     12  C   UNL     1      25.142  -3.892  18.540 -0.31 +0.00    +0.211 C 
+DOCKED: ATOM     13  O   UNL     1      24.073  -4.396  18.222 -0.59 -0.11    -0.644 OA
+DOCKED: ATOM     14  O   UNL     1      26.144  -4.587  18.627 -0.06 +0.02    -0.644 OA
+DOCKED: ENDBRANCH   6  12
+DOCKED: ENDBRANCH   1   5
+DOCKED: BRANCH   2  15
+DOCKED: ATOM     15  C   UNL     1      21.619  -1.905  15.640 -0.13 -0.29    +0.277 C 
+DOCKED: ATOM     16  N   UNL     1      21.177  -0.842  14.730 -0.30 +0.12    -0.062 N 
+DOCKED: ATOM     17  C   UNL     1      20.047  -1.316  13.922 -0.20 -0.43    +0.233 C 
+DOCKED: ATOM     18  H   UNL     1      20.891  -0.037  15.268 +0.13 -0.49    +0.278 HD
+DOCKED: ATOM     19  H   UNL     1      21.940  -0.584  14.121 -0.33 -1.06    +0.278 HD
+DOCKED: ATOM     20  C   UNL     1      18.860  -1.631  14.834 -0.27 -0.04    +0.027 C 
+DOCKED: ATOM     21  C   UNL     1      19.265  -2.718  15.834 -0.20 -0.00    +0.004 C 
+DOCKED: ATOM     22  C   UNL     1      20.492  -2.243  16.619 -0.15 -0.03    +0.043 C 
+DOCKED: ENDBRANCH   2  15
+DOCKED: TORSDOF 3
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 4 of 10
+Run: 4 Seed: 1912285969 764345697 [ Run 4 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -9.835
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 23.158 -1.740 17.314 quatxyzw -0.188080 0.488568 0.804362 0.280944 center 3.318 -1.219 0.001 ntor 3 168.5625 6.6184 24.7126
+State:	 23.158  -1.740  17.314  -0.196  0.509  0.838 147.367    168.56    6.62   24.71
+
+DOCKED: MODEL        4
+DOCKED: USER    Run = 4
+DOCKED: USER    DPF = dpf/decoy_275.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -7.82 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    1.84 uM (micromolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -7.89 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -6.06 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   -1.82 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -1.95 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_275.pdbqt
+DOCKED: USER    NEWDPF about 3.318000 -1.219000 0.001000
+DOCKED: USER    NEWDPF tran0 23.157541 -1.739638 17.313616
+DOCKED: USER    NEWDPF quaternion0 -0.188080 0.488568 0.804362 0.280944
+DOCKED: USER    NEWDPF axisangle0 -0.195973 0.509072 0.838117 147.366915
+DOCKED: USER    NEWDPF quat0 -0.195973 0.509072 0.838117 147.366915
+DOCKED: USER    NEWDPF dihe0 168.56 6.62 24.71 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  3 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_3  and  C_17 
+DOCKED: REMARK    2  A    between atoms: C_4  and  N_8 
+DOCKED: REMARK       I    between atoms: N_8  and  C_9 
+DOCKED: REMARK    3  A    between atoms: C_9  and  C_11 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  N   UNL     1      23.131  -2.116  17.789 -0.07 +0.10    -0.324 N 
+DOCKED: ATOM      2  C   UNL     1      22.834  -1.680  16.548 -0.16 -0.18    +0.253 C 
+DOCKED: ATOM      3  O   UNL     1      23.581  -0.912  15.980 -0.20 +0.31    -0.271 OA
+DOCKED: ATOM      4  H   UNL     1      22.576  -2.788  18.214 +0.09 -0.03    +0.169 HD
+DOCKED: ENDROOT
+DOCKED: BRANCH   1   5
+DOCKED: ATOM      5  C   UNL     1      24.236  -1.600  18.461 -0.25 -0.01    +0.053 A 
+DOCKED: ATOM      6  C   UNL     1      25.273  -2.454  18.874 -0.36 -0.01    +0.067 A 
+DOCKED: ATOM      7  C   UNL     1      26.377  -1.922  19.549 -0.46 -0.00    +0.022 A 
+DOCKED: ATOM      8  C   UNL     1      26.442  -0.570  19.802 -0.36 -0.00    +0.020 A 
+DOCKED: ATOM      9  C   UNL     1      25.415   0.269  19.394 -0.37 -0.00    +0.013 A 
+DOCKED: ATOM     10  C   UNL     1      24.319  -0.240  18.727 -0.25 -0.01    +0.049 A 
+DOCKED: ATOM     11 BR   UNL     1      25.520   2.123  19.752 -0.92 +0.02    -0.051 Br
+DOCKED: BRANCH   6  12
+DOCKED: ATOM     12  C   UNL     1      25.198  -3.896  18.598 -0.29 +0.00    +0.211 C 
+DOCKED: ATOM     13  O   UNL     1      24.129  -4.405  18.289 -0.57 -0.12    -0.644 OA
+DOCKED: ATOM     14  O   UNL     1      26.204  -4.587  18.677 -0.03 +0.02    -0.644 OA
+DOCKED: ENDBRANCH   6  12
+DOCKED: ENDBRANCH   1   5
+DOCKED: BRANCH   2  15
+DOCKED: ATOM     15  C   UNL     1      21.575  -2.149  15.867 -0.11 -0.24    +0.277 C 
+DOCKED: ATOM     16  N   UNL     1      21.560  -1.667  14.482 -0.10 +0.11    -0.062 N 
+DOCKED: ATOM     17  C   UNL     1      20.373  -2.182  13.787 -0.26 -0.32    +0.233 C 
+DOCKED: ATOM     18  H   UNL     1      21.539  -0.658  14.478 -0.36 -0.71    +0.278 HD
+DOCKED: ATOM     19  H   UNL     1      22.391  -1.986  14.007 -0.35 -0.67    +0.278 HD
+DOCKED: ATOM     20  C   UNL     1      19.111  -1.635  14.455 -0.27 -0.04    +0.027 C 
+DOCKED: ATOM     21  C   UNL     1      19.079  -2.079  15.919 -0.23 -0.00    +0.004 C 
+DOCKED: ATOM     22  C   UNL     1      20.358  -1.601  16.615 -0.17 -0.03    +0.043 C 
+DOCKED: ENDBRANCH   2  15
+DOCKED: TORSDOF 3
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 5 of 10
+Run: 5 Seed: 529341320 260856501 [ Run 5 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -9.872
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 21.924 0.370 17.681 quatxyzw 0.255584 -0.811737 -0.504224 -0.146691 center 3.318 -1.219 0.001 ntor 3 -147.7809 -17.7867 -83.3960
+State:	 21.924   0.370  17.681   0.258 -0.821 -0.510 -163.130   -147.78  -17.79  -83.40
+
+DOCKED: MODEL        5
+DOCKED: USER    Run = 5
+DOCKED: USER    DPF = dpf/decoy_275.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -7.86 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    1.73 uM (micromolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -7.86 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -5.95 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   -1.91 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -2.01 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_275.pdbqt
+DOCKED: USER    NEWDPF about 3.318000 -1.219000 0.001000
+DOCKED: USER    NEWDPF tran0 21.923672 0.370034 17.681374
+DOCKED: USER    NEWDPF quaternion0 0.255584 -0.811737 -0.504224 -0.146691
+DOCKED: USER    NEWDPF axisangle0 0.258379 -0.820614 -0.509738 -163.129538
+DOCKED: USER    NEWDPF quat0 0.258379 -0.820614 -0.509738 -163.129538
+DOCKED: USER    NEWDPF dihe0 -147.78 -17.79 -83.40 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  3 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_3  and  C_17 
+DOCKED: REMARK    2  A    between atoms: C_4  and  N_8 
+DOCKED: REMARK       I    between atoms: N_8  and  C_9 
+DOCKED: REMARK    3  A    between atoms: C_9  and  C_11 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  N   UNL     1      21.585   0.412  18.183 -0.07 +0.15    -0.324 N 
+DOCKED: ATOM      2  C   UNL     1      22.001  -0.135  17.023 -0.19 -0.19    +0.253 C 
+DOCKED: ATOM      3  O   UNL     1      23.106   0.121  16.594 -0.25 +0.23    -0.271 OA
+DOCKED: ATOM      4  H   UNL     1      20.734   0.149  18.567 +0.07 -0.07    +0.169 HD
+DOCKED: ENDROOT
+DOCKED: BRANCH   1   5
+DOCKED: ATOM      5  C   UNL     1      22.379   1.355  18.831 -0.21 -0.02    +0.053 A 
+DOCKED: ATOM      6  C   UNL     1      21.816   2.562  19.281 -0.26 -0.02    +0.067 A 
+DOCKED: ATOM      7  C   UNL     1      22.625   3.500  19.930 -0.29 -0.00    +0.022 A 
+DOCKED: ATOM      8  C   UNL     1      23.963   3.237  20.124 -0.35 -0.01    +0.020 A 
+DOCKED: ATOM      9  C   UNL     1      24.515   2.046  19.677 -0.39 -0.00    +0.013 A 
+DOCKED: ATOM     10  C   UNL     1      23.730   1.108  19.035 -0.26 -0.01    +0.049 A 
+DOCKED: ATOM     11 BR   UNL     1      26.354   1.702  19.950 -0.93 +0.02    -0.051 Br
+DOCKED: BRANCH   6  12
+DOCKED: ATOM     12  C   UNL     1      20.386   2.835  19.072 -0.14 -0.04    +0.211 C 
+DOCKED: ATOM     13  O   UNL     1      19.594   1.907  18.984 +0.04 +0.17    -0.644 OA
+DOCKED: ATOM     14  O   UNL     1      19.991   3.988  18.987 -0.58 -0.20    -0.644 OA
+DOCKED: ENDBRANCH   6  12
+DOCKED: ENDBRANCH   1   5
+DOCKED: BRANCH   2  15
+DOCKED: ATOM     15  C   UNL     1      21.093  -1.066  16.262 -0.15 -0.26    +0.277 C 
+DOCKED: ATOM     16  N   UNL     1      21.568  -1.187  14.879 -0.16 +0.11    -0.062 N 
+DOCKED: ATOM     17  C   UNL     1      20.734  -2.151  14.149 -0.28 -0.32    +0.233 C 
+DOCKED: ATOM     18  H   UNL     1      21.515  -0.287  14.425 -0.32 -0.78    +0.278 HD
+DOCKED: ATOM     19  H   UNL     1      22.525  -1.506  14.880 -0.40 -0.59    +0.278 HD
+DOCKED: ATOM     20  C   UNL     1      19.297  -1.632  14.074 -0.31 -0.04    +0.027 C 
+DOCKED: ATOM     21  C   UNL     1      18.749  -1.453  15.493 -0.25 -0.00    +0.004 C 
+DOCKED: ATOM     22  C   UNL     1      19.669  -0.505  16.269 -0.28 -0.05    +0.043 C 
+DOCKED: ENDBRANCH   2  15
+DOCKED: TORSDOF 3
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 6 of 10
+Run: 6 Seed: 1119186284 877550794 [ Run 6 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -9.756
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 21.792 0.116 17.315 quatxyzw 0.287141 -0.716961 -0.582710 -0.252915 center 3.318 -1.219 0.001 ntor 3 -161.8271 -43.6063 -93.5017
+State:	 21.792   0.116  17.315   0.297 -0.741 -0.602 -150.700   -161.83  -43.61  -93.50
+
+DOCKED: MODEL        6
+DOCKED: USER    Run = 6
+DOCKED: USER    DPF = dpf/decoy_275.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -7.74 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    2.10 uM (micromolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -7.86 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -5.86 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   -1.99 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -1.90 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_275.pdbqt
+DOCKED: USER    NEWDPF about 3.318000 -1.219000 0.001000
+DOCKED: USER    NEWDPF tran0 21.791884 0.115742 17.314676
+DOCKED: USER    NEWDPF quaternion0 0.287141 -0.716961 -0.582710 -0.252915
+DOCKED: USER    NEWDPF axisangle0 0.296790 -0.741053 -0.602292 -150.699835
+DOCKED: USER    NEWDPF quat0 0.296790 -0.741053 -0.602292 -150.699835
+DOCKED: USER    NEWDPF dihe0 -161.83 -43.61 -93.50 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  3 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_3  and  C_17 
+DOCKED: REMARK    2  A    between atoms: C_4  and  N_8 
+DOCKED: REMARK       I    between atoms: N_8  and  C_9 
+DOCKED: REMARK    3  A    between atoms: C_9  and  C_11 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  N   UNL     1      21.571   0.010  17.870 -0.06 +0.17    -0.324 N 
+DOCKED: ATOM      2  C   UNL     1      21.803  -0.254  16.568 -0.21 -0.24    +0.253 C 
+DOCKED: ATOM      3  O   UNL     1      22.727   0.281  15.996 -0.28 +0.34    -0.271 OA
+DOCKED: ATOM      4  H   UNL     1      20.880  -0.474  18.349 +0.07 -0.07    +0.169 HD
+DOCKED: ENDROOT
+DOCKED: BRANCH   1   5
+DOCKED: ATOM      5  C   UNL     1      22.325   0.980  18.527 -0.20 -0.02    +0.053 A 
+DOCKED: ATOM      6  C   UNL     1      21.690   2.083  19.123 -0.21 -0.02    +0.067 A 
+DOCKED: ATOM      7  C   UNL     1      22.459   3.050  19.779 -0.32 -0.00    +0.022 A 
+DOCKED: ATOM      8  C   UNL     1      23.829   2.915  19.837 -0.31 -0.00    +0.020 A 
+DOCKED: ATOM      9  C   UNL     1      24.451   1.825  19.246 -0.38 -0.00    +0.013 A 
+DOCKED: ATOM     10  C   UNL     1      23.706   0.862  18.595 -0.26 -0.01    +0.049 A 
+DOCKED: ATOM     11 BR   UNL     1      26.333   1.658  19.334 -0.94 +0.02    -0.051 Br
+DOCKED: BRANCH   6  12
+DOCKED: ATOM     12  C   UNL     1      20.227   2.219  19.058 -0.14 -0.05    +0.211 C 
+DOCKED: ATOM     13  O   UNL     1      19.540   1.270  18.705 +0.06 +0.23    -0.644 OA
+DOCKED: ATOM     14  O   UNL     1      19.698   3.279  19.359 -0.54 -0.09    -0.644 OA
+DOCKED: ENDBRANCH   6  12
+DOCKED: ENDBRANCH   1   5
+DOCKED: BRANCH   2  15
+DOCKED: ATOM     15  C   UNL     1      20.912  -1.217  15.826 -0.17 -0.30    +0.277 C 
+DOCKED: ATOM     16  N   UNL     1      20.592  -0.666  14.505 -0.42 +0.13    -0.062 N 
+DOCKED: ATOM     17  C   UNL     1      19.787  -1.630  13.745 -0.26 -0.39    +0.233 C 
+DOCKED: ATOM     18  H   UNL     1      20.072   0.192  14.615 -0.32 -0.72    +0.278 HD
+DOCKED: ATOM     19  H   UNL     1      21.447  -0.476  14.005 -0.32 -0.89    +0.278 HD
+DOCKED: ATOM     20  C   UNL     1      18.453  -1.859  14.458 -0.22 -0.04    +0.027 C 
+DOCKED: ATOM     21  C   UNL     1      18.718  -2.409  15.862 -0.23 -0.00    +0.004 C 
+DOCKED: ATOM     22  C   UNL     1      19.621  -1.430  16.620 -0.18 -0.03    +0.043 C 
+DOCKED: ENDBRANCH   2  15
+DOCKED: TORSDOF 3
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 7 of 10
+Run: 7 Seed: 592599441 982756857 [ Run 7 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -9.750
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 23.171 -1.537 17.125 quatxyzw -0.290939 0.335064 0.819926 0.361675 center 3.318 -1.219 0.001 ntor 3 -23.6687 -14.8616 1.4976
+State:	 23.171  -1.537  17.125  -0.312  0.359  0.879 137.594    -23.67  -14.86    1.50
+
+DOCKED: MODEL        7
+DOCKED: USER    Run = 7
+DOCKED: USER    DPF = dpf/decoy_275.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -7.74 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    2.12 uM (micromolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -7.88 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -5.81 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   -2.07 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -1.88 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_275.pdbqt
+DOCKED: USER    NEWDPF about 3.318000 -1.219000 0.001000
+DOCKED: USER    NEWDPF tran0 23.170734 -1.537421 17.124735
+DOCKED: USER    NEWDPF quaternion0 -0.290939 0.335064 0.819926 0.361675
+DOCKED: USER    NEWDPF axisangle0 -0.312064 0.359394 0.879461 137.593818
+DOCKED: USER    NEWDPF quat0 -0.312064 0.359394 0.879461 137.593818
+DOCKED: USER    NEWDPF dihe0 -23.67 -14.86 1.50 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  3 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_3  and  C_17 
+DOCKED: REMARK    2  A    between atoms: C_4  and  N_8 
+DOCKED: REMARK       I    between atoms: N_8  and  C_9 
+DOCKED: REMARK    3  A    between atoms: C_9  and  C_11 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  N   UNL     1      23.270  -2.025  17.472 -0.07 +0.13    -0.324 N 
+DOCKED: ATOM      2  C   UNL     1      22.809  -1.355  16.397 -0.17 -0.22    +0.253 C 
+DOCKED: ATOM      3  O   UNL     1      23.291  -0.284  16.097 -0.25 +0.31    -0.271 OA
+DOCKED: ATOM      4  H   UNL     1      22.939  -2.915  17.668 +0.09 -0.04    +0.169 HD
+DOCKED: ENDROOT
+DOCKED: BRANCH   1   5
+DOCKED: ATOM      5  C   UNL     1      24.222  -1.437  18.301 -0.24 -0.01    +0.053 A 
+DOCKED: ATOM      6  C   UNL     1      25.232  -2.223  18.883 -0.35 -0.01    +0.067 A 
+DOCKED: ATOM      7  C   UNL     1      26.181  -1.619  19.715 -0.43 -0.00    +0.022 A 
+DOCKED: ATOM      8  C   UNL     1      26.122  -0.265  19.957 -0.39 -0.00    +0.020 A 
+DOCKED: ATOM      9  C   UNL     1      25.122   0.506  19.381 -0.35 -0.00    +0.013 A 
+DOCKED: ATOM     10  C   UNL     1      24.177  -0.074  18.558 -0.24 -0.01    +0.049 A 
+DOCKED: ATOM     11 BR   UNL     1      25.055   2.364  19.726 -0.87 +0.02    -0.051 Br
+DOCKED: BRANCH   6  12
+DOCKED: ATOM     12  C   UNL     1      25.290  -3.668  18.619 -0.33 -0.00    +0.211 C 
+DOCKED: ATOM     13  O   UNL     1      26.365  -4.252  18.649 -0.09 +0.04    -0.644 OA
+DOCKED: ATOM     14  O   UNL     1      24.265  -4.286  18.369 -0.53 -0.09    -0.644 OA
+DOCKED: ENDBRANCH   6  12
+DOCKED: ENDBRANCH   1   5
+DOCKED: BRANCH   2  15
+DOCKED: ATOM     15  C   UNL     1      21.695  -1.939  15.567 -0.13 -0.30    +0.277 C 
+DOCKED: ATOM     16  N   UNL     1      21.138  -0.899  14.695 -0.31 +0.12    -0.062 N 
+DOCKED: ATOM     17  C   UNL     1      20.104  -1.476  13.828 -0.24 -0.41    +0.233 C 
+DOCKED: ATOM     18  H   UNL     1      20.732  -0.169  15.261 +0.13 -0.48    +0.278 HD
+DOCKED: ATOM     19  H   UNL     1      21.875  -0.510  14.125 -0.32 -1.04    +0.278 HD
+DOCKED: ATOM     20  C   UNL     1      18.947  -1.994  14.685 -0.35 -0.03    +0.027 C 
+DOCKED: ATOM     21  C   UNL     1      19.469  -3.068  15.643 -0.20 -0.00    +0.004 C 
+DOCKED: ATOM     22  C   UNL     1      20.600  -2.475  16.491 -0.16 -0.02    +0.043 C 
+DOCKED: ENDBRANCH   2  15
+DOCKED: TORSDOF 3
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 8 of 10
+Run: 8 Seed: 764655081 1107360485 [ Run 8 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -9.884
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 23.136 -1.678 17.315 quatxyzw 0.198481 -0.454027 -0.813911 -0.303338 center 3.318 -1.219 0.001 ntor 3 168.4149 16.2569 20.7907
+State:	 23.136  -1.678  17.315   0.208 -0.476 -0.854 -144.684    168.41   16.26   20.79
+
+DOCKED: MODEL        8
+DOCKED: USER    Run = 8
+DOCKED: USER    DPF = dpf/decoy_275.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -7.87 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    1.70 uM (micromolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -7.94 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -6.17 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   -1.77 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -1.95 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_275.pdbqt
+DOCKED: USER    NEWDPF about 3.318000 -1.219000 0.001000
+DOCKED: USER    NEWDPF tran0 23.135852 -1.678089 17.314545
+DOCKED: USER    NEWDPF quaternion0 0.198481 -0.454027 -0.813911 -0.303338
+DOCKED: USER    NEWDPF axisangle0 0.208295 -0.476477 -0.854156 -144.683630
+DOCKED: USER    NEWDPF quat0 0.208295 -0.476477 -0.854156 -144.683630
+DOCKED: USER    NEWDPF dihe0 168.41 16.26 20.79 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  3 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_3  and  C_17 
+DOCKED: REMARK    2  A    between atoms: C_4  and  N_8 
+DOCKED: REMARK       I    between atoms: N_8  and  C_9 
+DOCKED: REMARK    3  A    between atoms: C_9  and  C_11 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  N   UNL     1      23.144  -2.084  17.766 -0.07 +0.11    -0.324 N 
+DOCKED: ATOM      2  C   UNL     1      22.787  -1.589  16.563 -0.16 -0.19    +0.253 C 
+DOCKED: ATOM      3  O   UNL     1      23.475  -0.749  16.025 -0.23 +0.31    -0.271 OA
+DOCKED: ATOM      4  H   UNL     1      22.638  -2.810  18.162 +0.09 -0.03    +0.169 HD
+DOCKED: ENDROOT
+DOCKED: BRANCH   1   5
+DOCKED: ATOM      5  C   UNL     1      24.239  -1.550  18.439 -0.25 -0.01    +0.053 A 
+DOCKED: ATOM      6  C   UNL     1      25.295  -2.386  18.843 -0.37 -0.01    +0.067 A 
+DOCKED: ATOM      7  C   UNL     1      26.389  -1.837  19.520 -0.46 -0.00    +0.022 A 
+DOCKED: ATOM      8  C   UNL     1      26.426  -0.486  19.784 -0.36 -0.00    +0.020 A 
+DOCKED: ATOM      9  C   UNL     1      25.382   0.335  19.385 -0.37 -0.00    +0.013 A 
+DOCKED: ATOM     10  C   UNL     1      24.294  -0.191  18.716 -0.25 -0.01    +0.049 A 
+DOCKED: ATOM     11 BR   UNL     1      25.449   2.188  19.758 -0.91 +0.02    -0.051 Br
+DOCKED: BRANCH   6  12
+DOCKED: ATOM     12  C   UNL     1      25.249  -3.827  18.555 -0.32 -0.00    +0.211 C 
+DOCKED: ATOM     13  O   UNL     1      24.190  -4.356  18.247 -0.58 -0.10    -0.644 OA
+DOCKED: ATOM     14  O   UNL     1      26.270  -4.497  18.624 -0.05 +0.03    -0.644 OA
+DOCKED: ENDBRANCH   6  12
+DOCKED: ENDBRANCH   1   5
+DOCKED: BRANCH   2  15
+DOCKED: ATOM     15  C   UNL     1      21.535  -2.084  15.887 -0.11 -0.24    +0.277 C 
+DOCKED: ATOM     16  N   UNL     1      21.565  -1.711  14.469 -0.10 +0.11    -0.062 N 
+DOCKED: ATOM     17  C   UNL     1      20.384  -2.254  13.785 -0.26 -0.31    +0.233 C 
+DOCKED: ATOM     18  H   UNL     1      21.567  -0.705  14.386 -0.38 -0.74    +0.278 HD
+DOCKED: ATOM     19  H   UNL     1      22.400  -2.083  14.042 -0.35 -0.62    +0.278 HD
+DOCKED: ATOM     20  C   UNL     1      19.118  -1.630  14.375 -0.26 -0.04    +0.027 C 
+DOCKED: ATOM     21  C   UNL     1      19.040  -1.958  15.868 -0.24 -0.00    +0.004 C 
+DOCKED: ATOM     22  C   UNL     1      20.312  -1.453  16.558 -0.19 -0.03    +0.043 C 
+DOCKED: ENDBRANCH   2  15
+DOCKED: TORSDOF 3
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 9 of 10
+Run: 9 Seed: 1006978737 267463357 [ Run 9 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -9.113
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 20.411 -5.963 14.919 quatxyzw 0.020411 -0.113788 -0.904053 -0.411491 center 3.318 -1.219 0.001 ntor 3 171.7493 155.8060 29.1939
+State:	 20.411  -5.963  14.919   0.022 -0.125 -0.992 -131.403    171.75  155.81   29.19
+
+DOCKED: MODEL        9
+DOCKED: USER    Run = 9
+DOCKED: USER    DPF = dpf/decoy_275.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -7.10 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    6.22 uM (micromolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -7.46 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -6.52 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   -0.94 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -1.65 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_275.pdbqt
+DOCKED: USER    NEWDPF about 3.318000 -1.219000 0.001000
+DOCKED: USER    NEWDPF tran0 20.411481 -5.963079 14.919366
+DOCKED: USER    NEWDPF quaternion0 0.020411 -0.113788 -0.904053 -0.411491
+DOCKED: USER    NEWDPF axisangle0 0.022395 -0.124848 -0.991923 -131.402994
+DOCKED: USER    NEWDPF quat0 0.022395 -0.124848 -0.991923 -131.402994
+DOCKED: USER    NEWDPF dihe0 171.75 155.81 29.19 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  3 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_3  and  C_17 
+DOCKED: REMARK    2  A    between atoms: C_4  and  N_8 
+DOCKED: REMARK       I    between atoms: N_8  and  C_9 
+DOCKED: REMARK    3  A    between atoms: C_9  and  C_11 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  N   UNL     1      20.662  -6.504  15.031 -0.07 +0.07    -0.324 N 
+DOCKED: ATOM      2  C   UNL     1      19.688  -5.657  14.641 -0.11 -0.08    +0.253 C 
+DOCKED: ATOM      3  O   UNL     1      19.969  -4.532  14.290 -0.12 +0.13    -0.271 OA
+DOCKED: ATOM      4  H   UNL     1      20.449  -7.428  15.238 -0.36 -0.06    +0.169 HD
+DOCKED: ENDROOT
+DOCKED: BRANCH   1   5
+DOCKED: ATOM      5  C   UNL     1      21.974  -6.053  15.137 -0.24 -0.01    +0.053 A 
+DOCKED: ATOM      6  C   UNL     1      22.973  -6.583  14.302 -0.28 +0.00    +0.067 A 
+DOCKED: ATOM      7  C   UNL     1      24.288  -6.120  14.419 -0.31 +0.00    +0.022 A 
+DOCKED: ATOM      8  C   UNL     1      24.595  -5.151  15.348 -0.44 -0.00    +0.020 A 
+DOCKED: ATOM      9  C   UNL     1      23.607  -4.632  16.172 -0.38 -0.00    +0.013 A 
+DOCKED: ATOM     10  C   UNL     1      22.304  -5.078  16.068 -0.26 -0.01    +0.049 A 
+DOCKED: ATOM     11 BR   UNL     1      24.048  -3.303  17.443 -0.72 +0.01    -0.051 Br
+DOCKED: BRANCH   6  12
+DOCKED: ATOM     12  C   UNL     1      22.637  -7.616  13.311 -0.22 +0.08    +0.211 C 
+DOCKED: ATOM     13  O   UNL     1      21.558  -8.190  13.368 -0.36 -0.20    -0.644 OA
+DOCKED: ATOM     14  O   UNL     1      23.435  -7.900  12.430 -0.42 -0.54    -0.644 OA
+DOCKED: ENDBRANCH   6  12
+DOCKED: ENDBRANCH   1   5
+DOCKED: BRANCH   2  15
+DOCKED: ATOM     15  C   UNL     1      18.252  -6.112  14.639 -0.12 -0.08    +0.277 C 
+DOCKED: ATOM     16  N   UNL     1      18.202  -7.574  14.526 -0.23 +0.02    -0.062 N 
+DOCKED: ATOM     17  C   UNL     1      16.809  -8.032  14.600 -0.27 -0.05    +0.233 C 
+DOCKED: ATOM     18  H   UNL     1      18.601  -7.856  13.644 +0.13 -0.06    +0.278 HD
+DOCKED: ATOM     19  H   UNL     1      18.731  -7.986  15.280 -0.46 -0.13    +0.278 HD
+DOCKED: ATOM     20  C   UNL     1      16.022  -7.475  13.413 -0.42 -0.02    +0.027 C 
+DOCKED: ATOM     21  C   UNL     1      16.060  -5.945  13.454 -0.52 -0.00    +0.004 C 
+DOCKED: ATOM     22  C   UNL     1      17.520  -5.480  13.452 -0.35 -0.01    +0.043 C 
+DOCKED: ENDBRANCH   2  15
+DOCKED: TORSDOF 3
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+
+	BEGINNING GENETIC ALGORITHM DOCKING 10 of 10
+Run: 10 Seed: 486748174 872626763 [ Run 10 of 10 GA/GALS ]
+Beginning LAMARCKIAN GENETIC ALGORITHM (LGA), with a maximum of 2500000 energy evaluations.
+
+Final-Value: -9.759
+
+
+	FINAL GENETIC ALGORITHM DOCKED STATE
+	_______________________________________________
+
+
+Detailed state:  trans 21.695 0.226 17.393 quatxyzw 0.280811 -0.705867 -0.590212 -0.273031 center 3.318 -1.219 0.001 ntor 3 22.2554 -35.1555 -97.0016
+State:	 21.695   0.226  17.393   0.292 -0.734 -0.614 -148.311     22.26  -35.16  -97.00
+
+DOCKED: MODEL       10
+DOCKED: USER    Run = 10
+DOCKED: USER    DPF = dpf/decoy_275.dpf
+DOCKED: USER  
+DOCKED: USER    Estimated Free Energy of Binding    =   -7.75 kcal/mol  [=(1)+(2)+(3)-(4)]
+DOCKED: USER    Estimated Inhibition Constant, Ki   =    2.09 uM (micromolar)  [Temperature = 298.15 K]
+DOCKED: USER    
+DOCKED: USER    (1) Final Intermolecular Energy     =   -7.82 kcal/mol
+DOCKED: USER        vdW + Hbond + desolv Energy     =   -5.80 kcal/mol
+DOCKED: USER        Electrostatic Energy            =   -2.02 kcal/mol
+DOCKED: USER    (2) Final Total Internal Energy     =   -1.94 kcal/mol
+DOCKED: USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+DOCKED: USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+DOCKED: USER    
+DOCKED: USER    
+DOCKED: USER    NEWDPF move decoy_275.pdbqt
+DOCKED: USER    NEWDPF about 3.318000 -1.219000 0.001000
+DOCKED: USER    NEWDPF tran0 21.695125 0.225770 17.393341
+DOCKED: USER    NEWDPF quaternion0 0.280811 -0.705867 -0.590212 -0.273031
+DOCKED: USER    NEWDPF axisangle0 0.291902 -0.733746 -0.613523 -148.310588
+DOCKED: USER    NEWDPF quat0 0.291902 -0.733746 -0.613523 -148.310588
+DOCKED: USER    NEWDPF dihe0 22.26 -35.16 -97.00 
+DOCKED: USER  keepresnum = 1 
+DOCKED: USER  
+DOCKED: REMARK  3 active torsions:
+DOCKED: REMARK  status: ('A' for Active; 'I' for Inactive)
+DOCKED: REMARK    1  A    between atoms: C_3  and  C_17 
+DOCKED: REMARK    2  A    between atoms: C_4  and  N_8 
+DOCKED: REMARK       I    between atoms: N_8  and  C_9 
+DOCKED: REMARK    3  A    between atoms: C_9  and  C_11 
+DOCKED: USER                              x       y       z     vdW  Elec       q    Type
+DOCKED: USER                           _______ _______ _______ _____ _____    ______ ____
+DOCKED: ROOT
+DOCKED: ATOM      1  N   UNL     1      21.502   0.112  17.957 -0.06 +0.16    -0.324 N 
+DOCKED: ATOM      2  C   UNL     1      21.678  -0.138  16.644 -0.21 -0.23    +0.253 C 
+DOCKED: ATOM      3  O   UNL     1      22.566   0.418  16.035 -0.27 +0.33    -0.271 OA
+DOCKED: ATOM      4  H   UNL     1      20.842  -0.388  18.463 +0.07 -0.07    +0.169 HD
+DOCKED: ENDROOT
+DOCKED: BRANCH   1   5
+DOCKED: ATOM      5  C   UNL     1      22.269   1.088  18.587 -0.20 -0.02    +0.053 A 
+DOCKED: ATOM      6  C   UNL     1      21.649   2.213  19.159 -0.22 -0.02    +0.067 A 
+DOCKED: ATOM      7  C   UNL     1      22.431   3.187  19.789 -0.33 -0.00    +0.022 A 
+DOCKED: ATOM      8  C   UNL     1      23.799   3.038  19.846 -0.26 -0.00    +0.020 A 
+DOCKED: ATOM      9  C   UNL     1      24.407   1.927  19.279 -0.39 -0.00    +0.013 A 
+DOCKED: ATOM     10  C   UNL     1      23.649   0.957  18.654 -0.26 -0.01    +0.049 A 
+DOCKED: ATOM     11 BR   UNL     1      26.287   1.740  19.365 -0.95 +0.02    -0.051 Br
+DOCKED: BRANCH   6  12
+DOCKED: ATOM     12  C   UNL     1      20.187   2.364  19.096 -0.14 -0.05    +0.211 C 
+DOCKED: ATOM     13  O   UNL     1      19.676   3.457  19.299 -0.55 -0.13    -0.644 OA
+DOCKED: ATOM     14  O   UNL     1      19.483   1.397  18.840 +0.06 +0.20    -0.644 OA
+DOCKED: ENDBRANCH   6  12
+DOCKED: ENDBRANCH   1   5
+DOCKED: BRANCH   2  15
+DOCKED: ATOM     15  C   UNL     1      20.770  -1.109  15.934 -0.17 -0.30    +0.277 C 
+DOCKED: ATOM     16  N   UNL     1      20.542  -0.650  14.560 -0.42 +0.13    -0.062 N 
+DOCKED: ATOM     17  C   UNL     1      19.721  -1.629  13.837 -0.26 -0.38    +0.233 C 
+DOCKED: ATOM     18  H   UNL     1      20.066   0.240  14.577 -0.35 -0.74    +0.278 HD
+DOCKED: ATOM     19  H   UNL     1      21.430  -0.545  14.090 -0.32 -0.84    +0.278 HD
+DOCKED: ATOM     20  C   UNL     1      18.345  -1.730  14.497 -0.13 -0.04    +0.027 C 
+DOCKED: ATOM     21  C   UNL     1      18.513  -2.179  15.952 -0.24 -0.00    +0.004 C 
+DOCKED: ATOM     22  C   UNL     1      19.434  -1.191  16.676 -0.19 -0.03    +0.043 C 
+DOCKED: ENDBRANCH   2  15
+DOCKED: TORSDOF 3
+DOCKED: TER
+DOCKED: ENDMDL
+________________________________________________________________________________
+
+DPF> analysis                             # perform a ranked cluster analysis
+
+
+		CLUSTER ANALYSIS OF CONFORMATIONS
+		_________________________________
+
+Number of conformations = 10
+
+RMSD cluster analysis will be performed using the ligand atoms only (22 / 22 total atoms).
+
+Outputting structurally similar clusters, ranked in order of increasing energy.
+
+
+________________________________________________________________________________
+
+Number of distinct conformational clusters found = 3,  out of 10 runs,
+Using an rmsd-tolerance of 2.0 A
+
+
+	CLUSTERING HISTOGRAM
+	____________________
+
+________________________________________________________________________________
+     |           |     |           |     |                                    
+Clus | Lowest    | Run | Mean      | Num | Histogram                          
+-ter | Binding   |     | Binding   | in  |                                    
+Rank | Energy    |     | Energy    | Clus|    5    10   15   20   25   30   35
+_____|___________|_____|___________|_____|____:____|____:____|____:____|____:___
+   1 |     -7.87 |   8 |     -7.81 |   4 |####
+   2 |     -7.86 |   5 |     -7.78 |   4 |####
+   3 |     -7.11 |   1 |     -7.10 |   2 |##
+_____|___________|_____|___________|_____|______________________________________
+
+
+Number of multi-member conformational clusters found = 3, out of 10 runs.
+
+	RMSD TABLE
+	__________
+
+_____________________________________________________________________
+     |      |      |           |         |                 |
+Rank | Sub- | Run  | Binding   | Cluster | Reference       | Grep
+     | Rank |      | Energy    | RMSD    | RMSD            | Pattern
+_____|______|______|___________|_________|_________________|___________
+   1      1      8       -7.87      0.00     25.80           RANKING
+   1      2      4       -7.82      0.10     25.82           RANKING
+   1      3      3       -7.82      0.52     25.75           RANKING
+   1      4      7       -7.74      0.61     25.72           RANKING
+   2      1      5       -7.86      0.00     24.94           RANKING
+   2      2     10       -7.75      0.70     24.55           RANKING
+   2      3      2       -7.75      0.71     24.50           RANKING
+   2      4      6       -7.74      0.75     24.55           RANKING
+   3      1      1       -7.11      0.00     22.55           RANKING
+   3      2      9       -7.10      0.05     22.58           RANKING
+_______________________________________________________________________
+
+
+
+	INFORMATION ENTROPY ANALYSIS FOR THIS CLUSTERING
+	________________________________________________
+
+
+Information entropy for this clustering = 0.46  (rmstol = 2.00 Angstrom)
+
+_______________________________________________________________________
+
+
+	STATISTICAL MECHANICAL ANALYSIS
+	_______________________________
+
+
+Partition function, Q =    10.13            at Temperature, T = 298.15 K
+Free energy,        A ~ -1371.89 kcal/mol   at Temperature, T = 298.15 K
+Internal energy,    U =    -7.66 kcal/mol   at Temperature, T = 298.15 K
+Entropy,            S =     4.58 kcal/mol/K at Temperature, T = 298.15 K
+
+_______________________________________________________________________
+
+
+	LOWEST ENERGY DOCKED CONFORMATION from EACH CLUSTER
+	___________________________________________________
+
+
+
+Keeping original residue number (specified in the input PDBQ file) for outputting.
+
+MODEL        8
+USER    Run = 8
+USER    Cluster Rank = 1
+USER    Number of conformations in this cluster = 4
+USER  
+USER    RMSD from reference structure       = 25.804 A
+USER  
+USER    Estimated Free Energy of Binding    =   -7.87 kcal/mol  [=(1)+(2)+(3)-(4)]
+USER    Estimated Inhibition Constant, Ki   =    1.70 uM (micromolar)  [Temperature = 298.15 K]
+USER    
+USER    (1) Final Intermolecular Energy     =   -7.94 kcal/mol
+USER        vdW + Hbond + desolv Energy     =   -6.17 kcal/mol
+USER        Electrostatic Energy            =   -1.77 kcal/mol
+USER    (2) Final Total Internal Energy     =   -1.95 kcal/mol
+USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+USER    
+USER    
+USER  
+USER    DPF = dpf/decoy_275.dpf
+USER    NEWDPF move	decoy_275.pdbqt
+USER    NEWDPF about	3.318000 -1.219000 0.001000
+USER    NEWDPF tran0	23.135852 -1.678089 17.314545
+USER    NEWDPF axisangle0	0.208295 -0.476477 -0.854156 -144.683630
+USER    NEWDPF quaternion0	0.198481 -0.454027 -0.813911 -0.303338
+USER    NEWDPF dihe0	168.41 16.26 20.79 
+USER  
+USER                              x       y       z    vdW   Elec        q     RMS 
+ATOM      1  N   UNL     1      23.144  -2.084  17.766 -0.07 +0.11    -0.324    25.804
+ATOM      2  C   UNL     1      22.787  -1.589  16.563 -0.16 -0.19    +0.253    25.804
+ATOM      3  O   UNL     1      23.475  -0.749  16.025 -0.23 +0.31    -0.271    25.804
+ATOM      4  H   UNL     1      22.638  -2.810  18.162 +0.09 -0.03    +0.169    25.804
+ATOM      5  C   UNL     1      24.239  -1.550  18.439 -0.25 -0.01    +0.053    25.804
+ATOM      6  C   UNL     1      25.295  -2.386  18.843 -0.37 -0.01    +0.067    25.804
+ATOM      7  C   UNL     1      26.389  -1.837  19.520 -0.46 -0.00    +0.022    25.804
+ATOM      8  C   UNL     1      26.426  -0.486  19.784 -0.36 -0.00    +0.020    25.804
+ATOM      9  C   UNL     1      25.382   0.335  19.385 -0.37 -0.00    +0.013    25.804
+ATOM     10  C   UNL     1      24.294  -0.191  18.716 -0.25 -0.01    +0.049    25.804
+ATOM     11 BR   UNL     1      25.449   2.188  19.758 -0.91 +0.02    -0.051    25.804
+ATOM     12  C   UNL     1      25.249  -3.827  18.555 -0.32 -0.00    +0.211    25.804
+ATOM     13  O   UNL     1      24.190  -4.356  18.247 -0.58 -0.10    -0.644    25.804
+ATOM     14  O   UNL     1      26.270  -4.497  18.624 -0.05 +0.03    -0.644    25.804
+ATOM     15  C   UNL     1      21.535  -2.084  15.887 -0.11 -0.24    +0.277    25.804
+ATOM     16  N   UNL     1      21.565  -1.711  14.469 -0.10 +0.11    -0.062    25.804
+ATOM     17  C   UNL     1      20.384  -2.254  13.785 -0.26 -0.31    +0.233    25.804
+ATOM     18  H   UNL     1      21.567  -0.705  14.386 -0.38 -0.74    +0.278    25.804
+ATOM     19  H   UNL     1      22.400  -2.083  14.042 -0.35 -0.62    +0.278    25.804
+ATOM     20  C   UNL     1      19.118  -1.630  14.375 -0.26 -0.04    +0.027    25.804
+ATOM     21  C   UNL     1      19.040  -1.958  15.868 -0.24 -0.00    +0.004    25.804
+ATOM     22  C   UNL     1      20.312  -1.453  16.558 -0.19 -0.03    +0.043    25.804
+TER
+ENDMDL
+MODEL        5
+USER    Run = 5
+USER    Cluster Rank = 2
+USER    Number of conformations in this cluster = 4
+USER  
+USER    RMSD from reference structure       = 24.939 A
+USER  
+USER    Estimated Free Energy of Binding    =   -7.86 kcal/mol  [=(1)+(2)+(3)-(4)]
+USER    Estimated Inhibition Constant, Ki   =    1.73 uM (micromolar)  [Temperature = 298.15 K]
+USER    
+USER    (1) Final Intermolecular Energy     =   -7.86 kcal/mol
+USER        vdW + Hbond + desolv Energy     =   -5.95 kcal/mol
+USER        Electrostatic Energy            =   -1.91 kcal/mol
+USER    (2) Final Total Internal Energy     =   -2.01 kcal/mol
+USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+USER    
+USER    
+USER  
+USER    DPF = dpf/decoy_275.dpf
+USER    NEWDPF move	decoy_275.pdbqt
+USER    NEWDPF about	3.318000 -1.219000 0.001000
+USER    NEWDPF tran0	21.923672 0.370034 17.681374
+USER    NEWDPF axisangle0	0.258379 -0.820614 -0.509738 -163.129538
+USER    NEWDPF quaternion0	0.255584 -0.811737 -0.504224 -0.146691
+USER    NEWDPF dihe0	-147.78 -17.79 -83.40 
+USER  
+USER                              x       y       z    vdW   Elec        q     RMS 
+ATOM      1  N   UNL     1      21.585   0.412  18.183 -0.07 +0.15    -0.324    24.939
+ATOM      2  C   UNL     1      22.001  -0.135  17.023 -0.19 -0.19    +0.253    24.939
+ATOM      3  O   UNL     1      23.106   0.121  16.594 -0.25 +0.23    -0.271    24.939
+ATOM      4  H   UNL     1      20.734   0.149  18.567 +0.07 -0.07    +0.169    24.939
+ATOM      5  C   UNL     1      22.379   1.355  18.831 -0.21 -0.02    +0.053    24.939
+ATOM      6  C   UNL     1      21.816   2.562  19.281 -0.26 -0.02    +0.067    24.939
+ATOM      7  C   UNL     1      22.625   3.500  19.930 -0.29 -0.00    +0.022    24.939
+ATOM      8  C   UNL     1      23.963   3.237  20.124 -0.35 -0.01    +0.020    24.939
+ATOM      9  C   UNL     1      24.515   2.046  19.677 -0.39 -0.00    +0.013    24.939
+ATOM     10  C   UNL     1      23.730   1.108  19.035 -0.26 -0.01    +0.049    24.939
+ATOM     11 BR   UNL     1      26.354   1.702  19.950 -0.93 +0.02    -0.051    24.939
+ATOM     12  C   UNL     1      20.386   2.835  19.072 -0.14 -0.04    +0.211    24.939
+ATOM     13  O   UNL     1      19.594   1.907  18.984 +0.04 +0.17    -0.644    24.939
+ATOM     14  O   UNL     1      19.991   3.988  18.987 -0.58 -0.20    -0.644    24.939
+ATOM     15  C   UNL     1      21.093  -1.066  16.262 -0.15 -0.26    +0.277    24.939
+ATOM     16  N   UNL     1      21.568  -1.187  14.879 -0.16 +0.11    -0.062    24.939
+ATOM     17  C   UNL     1      20.734  -2.151  14.149 -0.28 -0.32    +0.233    24.939
+ATOM     18  H   UNL     1      21.515  -0.287  14.425 -0.32 -0.78    +0.278    24.939
+ATOM     19  H   UNL     1      22.525  -1.506  14.880 -0.40 -0.59    +0.278    24.939
+ATOM     20  C   UNL     1      19.297  -1.632  14.074 -0.31 -0.04    +0.027    24.939
+ATOM     21  C   UNL     1      18.749  -1.453  15.493 -0.25 -0.00    +0.004    24.939
+ATOM     22  C   UNL     1      19.669  -0.505  16.269 -0.28 -0.05    +0.043    24.939
+TER
+ENDMDL
+MODEL        1
+USER    Run = 1
+USER    Cluster Rank = 3
+USER    Number of conformations in this cluster = 2
+USER  
+USER    RMSD from reference structure       = 22.554 A
+USER  
+USER    Estimated Free Energy of Binding    =   -7.11 kcal/mol  [=(1)+(2)+(3)-(4)]
+USER    Estimated Inhibition Constant, Ki   =    6.18 uM (micromolar)  [Temperature = 298.15 K]
+USER    
+USER    (1) Final Intermolecular Energy     =   -7.47 kcal/mol
+USER        vdW + Hbond + desolv Energy     =   -6.51 kcal/mol
+USER        Electrostatic Energy            =   -0.96 kcal/mol
+USER    (2) Final Total Internal Energy     =   -1.65 kcal/mol
+USER    (3) Torsional Free Energy           =   +0.89 kcal/mol
+USER    (4) Unbound System's Energy         =   -1.12 kcal/mol
+USER    
+USER    
+USER  
+USER    DPF = dpf/decoy_275.dpf
+USER    NEWDPF move	decoy_275.pdbqt
+USER    NEWDPF about	3.318000 -1.219000 0.001000
+USER    NEWDPF tran0	20.415071 -5.956318 14.886766
+USER    NEWDPF axisangle0	0.014913 -0.133681 -0.990912 -131.541952
+USER    NEWDPF quaternion0	0.013600 -0.121905 -0.903625 -0.410385
+USER    NEWDPF dihe0	170.32 154.26 29.78 
+USER  
+USER                              x       y       z    vdW   Elec        q     RMS 
+ATOM      1  N   UNL     1      20.664  -6.496  15.008 -0.07 +0.07    -0.324    22.554
+ATOM      2  C   UNL     1      19.691  -5.654  14.606 -0.11 -0.08    +0.253    22.554
+ATOM      3  O   UNL     1      19.974  -4.536  14.231 -0.12 +0.13    -0.271    22.554
+ATOM      4  H   UNL     1      20.449  -7.414  15.235 -0.35 -0.06    +0.169    22.554
+ATOM      5  C   UNL     1      21.979  -6.047  15.098 -0.24 -0.01    +0.053    22.554
+ATOM      6  C   UNL     1      22.969  -6.589  14.260 -0.28 +0.00    +0.067    22.554
+ATOM      7  C   UNL     1      24.286  -6.129  14.361 -0.30 +0.00    +0.022    22.554
+ATOM      8  C   UNL     1      24.604  -5.151  15.277 -0.46 -0.00    +0.020    22.554
+ATOM      9  C   UNL     1      23.624  -4.620  16.103 -0.38 -0.00    +0.013    22.554
+ATOM     10  C   UNL     1      22.319  -5.063  16.016 -0.26 -0.01    +0.049    22.554
+ATOM     11 BR   UNL     1      24.080  -3.279  17.357 -0.72 +0.01    -0.051    22.554
+ATOM     12  C   UNL     1      22.621  -7.631  13.283 -0.21 +0.08    +0.211    22.554
+ATOM     13  O   UNL     1      21.552  -8.220  13.371 -0.36 -0.20    -0.644    22.554
+ATOM     14  O   UNL     1      23.400  -7.909  12.382 -0.40 -0.57    -0.644    22.554
+ATOM     15  C   UNL     1      18.253  -6.103  14.621 -0.12 -0.08    +0.277    22.554
+ATOM     16  N   UNL     1      18.196  -7.564  14.501 -0.23 +0.02    -0.062    22.554
+ATOM     17  C   UNL     1      16.803  -8.017  14.591 -0.27 -0.05    +0.233    22.554
+ATOM     18  H   UNL     1      18.583  -7.843  13.612 +0.13 -0.07    +0.278    22.554
+ATOM     19  H   UNL     1      18.734  -7.982  15.246 -0.46 -0.12    +0.278    22.554
+ATOM     20  C   UNL     1      16.003  -7.451  13.417 -0.42 -0.02    +0.027    22.554
+ATOM     21  C   UNL     1      16.046  -5.921  13.466 -0.52 -0.00    +0.004    22.554
+ATOM     22  C   UNL     1      17.508  -5.462  13.448 -0.35 -0.01    +0.043    22.554
+TER
+ENDMDL
+
+
+AVSFLD: # AVS field file
+AVSFLD: #
+AVSFLD: # Created by AutoDock
+AVSFLD: #
+AVSFLD: ndim=2           # number of dimensions in the field
+AVSFLD: nspace=1         # number of physical coordinates
+AVSFLD: veclen=7         # vector size
+AVSFLD: dim1=22          # atoms
+AVSFLD: dim2=3           # conformations
+AVSFLD: data=Real       # data type (byte,integer,Real,double)
+AVSFLD: field=uniform    # field coordinate layout
+AVSFLD: label= x y z vdW Elec q RMS
+AVSFLD: variable 1 file = dpf/decoy_275.dlg.pdb filetype = ascii offset = 5 stride = 12
+AVSFLD: variable 2 file = dpf/decoy_275.dlg.pdb filetype = ascii offset = 6 stride = 12
+AVSFLD: variable 3 file = dpf/decoy_275.dlg.pdb filetype = ascii offset = 7 stride = 12
+AVSFLD: variable 4 file = dpf/decoy_275.dlg.pdb filetype = ascii offset = 8 stride = 12
+AVSFLD: variable 5 file = dpf/decoy_275.dlg.pdb filetype = ascii offset = 9 stride = 12
+AVSFLD: variable 6 file = dpf/decoy_275.dlg.pdb filetype = ascii offset = 10 stride = 12
+AVSFLD: variable 7 file = dpf/decoy_275.dlg.pdb filetype = ascii offset = 11 stride = 12
+AVSFLD: # end of file
+
+>>> Closing the docking parameter file (DPF)...
+This docking finished at:			4:11 10" p.m., 05/03/2026
+
+
+________________________________________________________________________________
+
+autodock4: Successful Completion on "DESKTOP-1RTACLB"
+
+Real= 1m 42.29s,  CPU= 1m 42.20s,  System= 0.08s
+________________________________________________________________________________
+
